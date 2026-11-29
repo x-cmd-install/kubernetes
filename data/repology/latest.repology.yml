@@ -1,1528 +1,34 @@
-- repo: aerynos
-  srcname: kubectl
-  visiblename: kubectl
-  version: 1.37.3
-  origversion: null
-  status: newest
-  summary: Command line interface for running commands against Kubernetes clusters
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_19
-  subrepo: community
-  srcname: kubernetes
-  binname: kube-apiserver
-  visiblename: kube-apiserver
-  version: 1.28.4
-  origversion: 1.28.4-r3
-  status: outdated
-  summary: Kubernetes - kube-apiserver
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_19
-  subrepo: community
-  srcname: kubernetes
-  binname: kube-apiserver-openrc
-  visiblename: kube-apiserver-openrc
-  version: 1.28.4
-  origversion: 1.28.4-r3
-  status: outdated
-  summary: Kubernetes - kube-apiserver (OpenRC init scripts)
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_19
-  subrepo: community
-  srcname: kubernetes
-  binname: kube-controller-manager
-  visiblename: kube-controller-manager
-  version: 1.28.4
-  origversion: 1.28.4-r3
-  status: outdated
-  summary: Kubernetes - kube-controller-manager
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_19
-  subrepo: community
-  srcname: kubernetes
-  binname: kube-controller-manager-openrc
-  visiblename: kube-controller-manager-openrc
-  version: 1.28.4
-  origversion: 1.28.4-r3
-  status: outdated
-  summary: Kubernetes - kube-controller-manager (OpenRC init scripts)
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_19
-  subrepo: community
+- repo: manjaro_unstable
+  subrepo: extra
   srcname: kubernetes
   binname: kube-proxy
   visiblename: kube-proxy
-  version: 1.28.4
-  origversion: 1.28.4-r3
-  status: outdated
-  summary: Kubernetes - kube-proxy
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: aosc
-  srcname: app-containers/kubernetes
-  binname: kubectl
-  visiblename: kubectl
-  version: 1.37.1
-  origversion: 1.37.1-2
-  status: outdated
-  summary: A command-line tool to manage Kubernetes instances and resources
-  maintainers:
-    - fallback-mnt-aosc@repology
-  categories:
-    - admin
-- repo: alpine_3_19
-  subrepo: community
-  srcname: kubernetes
-  binname: kube-proxy-openrc
-  visiblename: kube-proxy-openrc
-  version: 1.28.4
-  origversion: 1.28.4-r3
-  status: outdated
-  summary: Kubernetes - kube-proxy (OpenRC init scripts)
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_19
-  subrepo: community
-  srcname: kubernetes
-  binname: kube-scheduler
-  visiblename: kube-scheduler
-  version: 1.28.4
-  origversion: 1.28.4-r3
-  status: outdated
-  summary: Kubernetes - kube-scheduler
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_19
-  subrepo: community
-  srcname: kubernetes
-  binname: kube-scheduler-openrc
-  visiblename: kube-scheduler-openrc
-  version: 1.28.4
-  origversion: 1.28.4-r3
-  status: outdated
-  summary: Kubernetes - kube-scheduler (OpenRC init scripts)
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_19
-  subrepo: community
-  srcname: kubernetes
-  binname: kubeadm
-  visiblename: kubeadm
-  version: 1.28.4
-  origversion: 1.28.4-r3
-  status: outdated
-  summary: Kubernetes - kubeadm
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_19
-  subrepo: community
-  srcname: kubernetes
-  binname: kubeadm-bash-completion
-  visiblename: kubeadm-bash-completion
-  version: 1.28.4
-  origversion: 1.28.4-r3
-  status: outdated
-  summary: Bash completions for kubeadm
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_19
-  subrepo: community
-  srcname: kubernetes
-  binname: kubeadm-zsh-completion
-  visiblename: kubeadm-zsh-completion
-  version: 1.28.4
-  origversion: 1.28.4-r3
-  status: outdated
-  summary: Zsh completions for kubeadm
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_19
-  subrepo: community
-  srcname: kubernetes
-  binname: kubectl
-  visiblename: kubectl
-  version: 1.28.4
-  origversion: 1.28.4-r3
-  status: outdated
-  summary: Kubernetes - kubectl
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: parabola
-  subrepo: extra
-  srcname: kubernetes
-  binname: kubectl
-  visiblename: kubectl
   version: 1.37.2
   origversion: 1.37.2-1
   status: outdated
-  summary: A command line tool for communicating with a Kubernetes API server
+  summary: Kubernetes network proxy that runs on each node
   licenses:
     - Apache-2.0
-- repo: alpine_3_19
-  subrepo: community
-  srcname: kubernetes
-  binname: kubectl-bash-completion
-  visiblename: kubectl-bash-completion
-  version: 1.28.4
-  origversion: 1.28.4-r3
-  status: outdated
-  summary: Bash completions for kubectl
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_19
-  subrepo: community
-  srcname: kubernetes
-  binname: kubectl-zsh-completion
-  visiblename: kubectl-zsh-completion
-  version: 1.28.4
-  origversion: 1.28.4-r3
-  status: outdated
-  summary: Zsh completions for kubectl
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_19
-  subrepo: community
-  srcname: kubernetes
-  binname: kubelet
-  visiblename: kubelet
-  version: 1.28.4
-  origversion: 1.28.4-r3
-  status: outdated
-  summary: Kubernetes - kubelet
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_19
-  subrepo: community
-  srcname: kubernetes
-  binname: kubelet-openrc
-  visiblename: kubelet-openrc
-  version: 1.28.4
-  origversion: 1.28.4-r3
-  status: outdated
-  summary: Kubernetes - kubelet (OpenRC init scripts)
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_19
-  subrepo: community
-  srcname: kubernetes
-  binname: kubernetes
-  visiblename: kubernetes
-  version: 1.28.4
-  origversion: 1.28.4-r3
-  status: outdated
-  summary: Container Cluster Manager
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_20
-  subrepo: community
-  srcname: kubernetes
-  binname: kube-apiserver
-  visiblename: kube-apiserver
-  version: 1.30.9
-  origversion: 1.30.9-r0
-  status: outdated
-  summary: Kubernetes - kube-apiserver
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_20
-  subrepo: community
-  srcname: kubernetes
-  binname: kube-apiserver-openrc
-  visiblename: kube-apiserver-openrc
-  version: 1.30.9
-  origversion: 1.30.9-r0
-  status: outdated
-  summary: Kubernetes - kube-apiserver (OpenRC init scripts)
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_20
-  subrepo: community
+- repo: manjaro_unstable
+  subrepo: extra
   srcname: kubernetes
   binname: kube-controller-manager
   visiblename: kube-controller-manager
-  version: 1.30.9
-  origversion: 1.30.9-r0
+  version: 1.37.2
+  origversion: 1.37.2-1
   status: outdated
-  summary: Kubernetes - kube-controller-manager
-  maintainers:
-    - fcolista@alpinelinux.org
+  summary: Kubernetes control plane component that runs controller processes
   licenses:
     - Apache-2.0
-- repo: alpine_3_20
-  subrepo: community
-  srcname: kubernetes
-  binname: kube-controller-manager-openrc
-  visiblename: kube-controller-manager-openrc
-  version: 1.30.9
-  origversion: 1.30.9-r0
-  status: outdated
-  summary: Kubernetes - kube-controller-manager (OpenRC init scripts)
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_20
-  subrepo: community
-  srcname: kubernetes
-  binname: kube-proxy
-  visiblename: kube-proxy
-  version: 1.30.9
-  origversion: 1.30.9-r0
-  status: outdated
-  summary: Kubernetes - kube-proxy
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_20
-  subrepo: community
-  srcname: kubernetes
-  binname: kube-proxy-openrc
-  visiblename: kube-proxy-openrc
-  version: 1.30.9
-  origversion: 1.30.9-r0
-  status: outdated
-  summary: Kubernetes - kube-proxy (OpenRC init scripts)
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_20
-  subrepo: community
-  srcname: kubernetes
-  binname: kube-scheduler
-  visiblename: kube-scheduler
-  version: 1.30.9
-  origversion: 1.30.9-r0
-  status: outdated
-  summary: Kubernetes - kube-scheduler
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_20
-  subrepo: community
-  srcname: kubernetes
-  binname: kube-scheduler-openrc
-  visiblename: kube-scheduler-openrc
-  version: 1.30.9
-  origversion: 1.30.9-r0
-  status: outdated
-  summary: Kubernetes - kube-scheduler (OpenRC init scripts)
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_20
-  subrepo: community
-  srcname: kubernetes
-  binname: kubeadm
-  visiblename: kubeadm
-  version: 1.30.9
-  origversion: 1.30.9-r0
-  status: outdated
-  summary: Kubernetes - kubeadm
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_20
-  subrepo: community
-  srcname: kubernetes
-  binname: kubeadm-bash-completion
-  visiblename: kubeadm-bash-completion
-  version: 1.30.9
-  origversion: 1.30.9-r0
-  status: outdated
-  summary: Bash completions for kubeadm
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_20
-  subrepo: community
-  srcname: kubernetes
-  binname: kubeadm-zsh-completion
-  visiblename: kubeadm-zsh-completion
-  version: 1.30.9
-  origversion: 1.30.9-r0
-  status: outdated
-  summary: Zsh completions for kubeadm
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_20
-  subrepo: community
-  srcname: kubernetes
-  binname: kubectl
-  visiblename: kubectl
-  version: 1.30.9
-  origversion: 1.30.9-r0
-  status: outdated
-  summary: Kubernetes - kubectl
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_20
-  subrepo: community
-  srcname: kubernetes
-  binname: kubectl-bash-completion
-  visiblename: kubectl-bash-completion
-  version: 1.30.9
-  origversion: 1.30.9-r0
-  status: outdated
-  summary: Bash completions for kubectl
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_20
-  subrepo: community
-  srcname: kubernetes
-  binname: kubectl-zsh-completion
-  visiblename: kubectl-zsh-completion
-  version: 1.30.9
-  origversion: 1.30.9-r0
-  status: outdated
-  summary: Zsh completions for kubectl
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_20
-  subrepo: community
+- repo: manjaro_unstable
+  subrepo: extra
   srcname: kubernetes
   binname: kubelet
   visiblename: kubelet
-  version: 1.30.9
-  origversion: 1.30.9-r0
+  version: 1.37.2
+  origversion: 1.37.2-1
   status: outdated
-  summary: Kubernetes - kubelet
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_20
-  subrepo: community
-  srcname: kubernetes
-  binname: kubelet-openrc
-  visiblename: kubelet-openrc
-  version: 1.30.9
-  origversion: 1.30.9-r0
-  status: outdated
-  summary: Kubernetes - kubelet (OpenRC init scripts)
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_20
-  subrepo: community
-  srcname: kubernetes
-  binname: kubernetes
-  visiblename: kubernetes
-  version: 1.30.9
-  origversion: 1.30.9-r0
-  status: outdated
-  summary: Container Cluster Manager
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_21
-  subrepo: community
-  srcname: kubernetes
-  binname: kube-apiserver
-  visiblename: kube-apiserver
-  version: 1.31.5
-  origversion: 1.31.5-r3
-  status: outdated
-  summary: Kubernetes - kube-apiserver
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_21
-  subrepo: community
-  srcname: kubernetes
-  binname: kube-apiserver-openrc
-  visiblename: kube-apiserver-openrc
-  version: 1.31.5
-  origversion: 1.31.5-r3
-  status: outdated
-  summary: Kubernetes - kube-apiserver (OpenRC init scripts)
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_21
-  subrepo: community
-  srcname: kubernetes
-  binname: kube-controller-manager
-  visiblename: kube-controller-manager
-  version: 1.31.5
-  origversion: 1.31.5-r3
-  status: outdated
-  summary: Kubernetes - kube-controller-manager
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_21
-  subrepo: community
-  srcname: kubernetes
-  binname: kube-controller-manager-openrc
-  visiblename: kube-controller-manager-openrc
-  version: 1.31.5
-  origversion: 1.31.5-r3
-  status: outdated
-  summary: Kubernetes - kube-controller-manager (OpenRC init scripts)
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_21
-  subrepo: community
-  srcname: kubernetes
-  binname: kube-proxy
-  visiblename: kube-proxy
-  version: 1.31.5
-  origversion: 1.31.5-r3
-  status: outdated
-  summary: Kubernetes - kube-proxy
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_21
-  subrepo: community
-  srcname: kubernetes
-  binname: kube-proxy-openrc
-  visiblename: kube-proxy-openrc
-  version: 1.31.5
-  origversion: 1.31.5-r3
-  status: outdated
-  summary: Kubernetes - kube-proxy (OpenRC init scripts)
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_21
-  subrepo: community
-  srcname: kubernetes
-  binname: kube-scheduler
-  visiblename: kube-scheduler
-  version: 1.31.5
-  origversion: 1.31.5-r3
-  status: outdated
-  summary: Kubernetes - kube-scheduler
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_21
-  subrepo: community
-  srcname: kubernetes
-  binname: kube-scheduler-openrc
-  visiblename: kube-scheduler-openrc
-  version: 1.31.5
-  origversion: 1.31.5-r3
-  status: outdated
-  summary: Kubernetes - kube-scheduler (OpenRC init scripts)
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_21
-  subrepo: community
-  srcname: kubernetes
-  binname: kubeadm
-  visiblename: kubeadm
-  version: 1.31.5
-  origversion: 1.31.5-r3
-  status: outdated
-  summary: Kubernetes - kubeadm
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_21
-  subrepo: community
-  srcname: kubernetes
-  binname: kubeadm-bash-completion
-  visiblename: kubeadm-bash-completion
-  version: 1.31.5
-  origversion: 1.31.5-r3
-  status: outdated
-  summary: Bash completions for kubeadm
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_edge
-  subrepo: community
-  srcname: kubernetes
-  binname: kubeadm
-  visiblename: kubeadm
-  version: 1.37.1
-  origversion: 1.37.1-r1
-  status: outdated
-  summary: Kubernetes - kubeadm
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_21
-  subrepo: community
-  srcname: kubernetes
-  binname: kubeadm-zsh-completion
-  visiblename: kubeadm-zsh-completion
-  version: 1.31.5
-  origversion: 1.31.5-r3
-  status: outdated
-  summary: Zsh completions for kubeadm
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_21
-  subrepo: community
-  srcname: kubernetes
-  binname: kubectl
-  visiblename: kubectl
-  version: 1.31.5
-  origversion: 1.31.5-r3
-  status: outdated
-  summary: Kubernetes - kubectl
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_21
-  subrepo: community
-  srcname: kubernetes
-  binname: kubectl-bash-completion
-  visiblename: kubectl-bash-completion
-  version: 1.31.5
-  origversion: 1.31.5-r3
-  status: outdated
-  summary: Bash completions for kubectl
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_21
-  subrepo: community
-  srcname: kubernetes
-  binname: kubectl-convert
-  visiblename: kubectl-convert
-  version: 1.31.5
-  origversion: 1.31.5-r3
-  status: outdated
-  summary: Kubernetes - kubectl-convert
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_21
-  subrepo: community
-  srcname: kubernetes
-  binname: kubectl-zsh-completion
-  visiblename: kubectl-zsh-completion
-  version: 1.31.5
-  origversion: 1.31.5-r3
-  status: outdated
-  summary: Zsh completions for kubectl
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_21
-  subrepo: community
-  srcname: kubernetes
-  binname: kubelet
-  visiblename: kubelet
-  version: 1.31.5
-  origversion: 1.31.5-r3
-  status: outdated
-  summary: Kubernetes - kubelet
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_21
-  subrepo: community
-  srcname: kubernetes
-  binname: kubelet-openrc
-  visiblename: kubelet-openrc
-  version: 1.31.5
-  origversion: 1.31.5-r3
-  status: outdated
-  summary: Kubernetes - kubelet (OpenRC init scripts)
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_21
-  subrepo: community
-  srcname: kubernetes
-  binname: kubernetes
-  visiblename: kubernetes
-  version: 1.31.5
-  origversion: 1.31.5-r3
-  status: outdated
-  summary: Container Cluster Manager
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_22
-  subrepo: community
-  srcname: kubernetes
-  binname: kube-apiserver
-  visiblename: kube-apiserver
-  version: 1.33.1
-  origversion: 1.33.1-r5
-  status: outdated
-  summary: Kubernetes - kube-apiserver
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_22
-  subrepo: community
-  srcname: kubernetes
-  binname: kube-apiserver-openrc
-  visiblename: kube-apiserver-openrc
-  version: 1.33.1
-  origversion: 1.33.1-r5
-  status: outdated
-  summary: Kubernetes - kube-apiserver (OpenRC init scripts)
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_22
-  subrepo: community
-  srcname: kubernetes
-  binname: kube-controller-manager
-  visiblename: kube-controller-manager
-  version: 1.33.1
-  origversion: 1.33.1-r5
-  status: outdated
-  summary: Kubernetes - kube-controller-manager
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_22
-  subrepo: community
-  srcname: kubernetes
-  binname: kube-controller-manager-openrc
-  visiblename: kube-controller-manager-openrc
-  version: 1.33.1
-  origversion: 1.33.1-r5
-  status: outdated
-  summary: Kubernetes - kube-controller-manager (OpenRC init scripts)
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_22
-  subrepo: community
-  srcname: kubernetes
-  binname: kube-proxy
-  visiblename: kube-proxy
-  version: 1.33.1
-  origversion: 1.33.1-r5
-  status: outdated
-  summary: Kubernetes - kube-proxy
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_22
-  subrepo: community
-  srcname: kubernetes
-  binname: kube-proxy-openrc
-  visiblename: kube-proxy-openrc
-  version: 1.33.1
-  origversion: 1.33.1-r5
-  status: outdated
-  summary: Kubernetes - kube-proxy (OpenRC init scripts)
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_22
-  subrepo: community
-  srcname: kubernetes
-  binname: kube-scheduler
-  visiblename: kube-scheduler
-  version: 1.33.1
-  origversion: 1.33.1-r5
-  status: outdated
-  summary: Kubernetes - kube-scheduler
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_22
-  subrepo: community
-  srcname: kubernetes
-  binname: kube-scheduler-openrc
-  visiblename: kube-scheduler-openrc
-  version: 1.33.1
-  origversion: 1.33.1-r5
-  status: outdated
-  summary: Kubernetes - kube-scheduler (OpenRC init scripts)
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_22
-  subrepo: community
-  srcname: kubernetes
-  binname: kubeadm
-  visiblename: kubeadm
-  version: 1.33.1
-  origversion: 1.33.1-r5
-  status: outdated
-  summary: Kubernetes - kubeadm
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_22
-  subrepo: community
-  srcname: kubernetes
-  binname: kubeadm-bash-completion
-  visiblename: kubeadm-bash-completion
-  version: 1.33.1
-  origversion: 1.33.1-r5
-  status: outdated
-  summary: Bash completions for kubeadm
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_22
-  subrepo: community
-  srcname: kubernetes
-  binname: kubeadm-zsh-completion
-  visiblename: kubeadm-zsh-completion
-  version: 1.33.1
-  origversion: 1.33.1-r5
-  status: outdated
-  summary: Zsh completions for kubeadm
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_22
-  subrepo: community
-  srcname: kubernetes
-  binname: kubectl
-  visiblename: kubectl
-  version: 1.33.1
-  origversion: 1.33.1-r5
-  status: outdated
-  summary: Kubernetes - kubectl
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_22
-  subrepo: community
-  srcname: kubernetes
-  binname: kubectl-bash-completion
-  visiblename: kubectl-bash-completion
-  version: 1.33.1
-  origversion: 1.33.1-r5
-  status: outdated
-  summary: Bash completions for kubectl
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_22
-  subrepo: community
-  srcname: kubernetes
-  binname: kubectl-convert
-  visiblename: kubectl-convert
-  version: 1.33.1
-  origversion: 1.33.1-r5
-  status: outdated
-  summary: Kubernetes - kubectl-convert
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_22
-  subrepo: community
-  srcname: kubernetes
-  binname: kubectl-zsh-completion
-  visiblename: kubectl-zsh-completion
-  version: 1.33.1
-  origversion: 1.33.1-r5
-  status: outdated
-  summary: Zsh completions for kubectl
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_22
-  subrepo: community
-  srcname: kubernetes
-  binname: kubelet
-  visiblename: kubelet
-  version: 1.33.1
-  origversion: 1.33.1-r5
-  status: outdated
-  summary: Kubernetes - kubelet
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_22
-  subrepo: community
-  srcname: kubernetes
-  binname: kubelet-openrc
-  visiblename: kubelet-openrc
-  version: 1.33.1
-  origversion: 1.33.1-r5
-  status: outdated
-  summary: Kubernetes - kubelet (OpenRC init scripts)
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_22
-  subrepo: community
-  srcname: kubernetes
-  binname: kubernetes
-  visiblename: kubernetes
-  version: 1.33.1
-  origversion: 1.33.1-r5
-  status: outdated
-  summary: Container Cluster Manager
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_23
-  subrepo: community
-  srcname: kubernetes
-  binname: kube-apiserver
-  visiblename: kube-apiserver
-  version: 1.34.2
-  origversion: 1.34.2-r6
-  status: outdated
-  summary: Kubernetes - kube-apiserver
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_23
-  subrepo: community
-  srcname: kubernetes
-  binname: kube-apiserver-openrc
-  visiblename: kube-apiserver-openrc
-  version: 1.34.2
-  origversion: 1.34.2-r6
-  status: outdated
-  summary: Kubernetes - kube-apiserver (OpenRC init scripts)
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_23
-  subrepo: community
-  srcname: kubernetes
-  binname: kube-controller-manager
-  visiblename: kube-controller-manager
-  version: 1.34.2
-  origversion: 1.34.2-r6
-  status: outdated
-  summary: Kubernetes - kube-controller-manager
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_23
-  subrepo: community
-  srcname: kubernetes
-  binname: kube-controller-manager-openrc
-  visiblename: kube-controller-manager-openrc
-  version: 1.34.2
-  origversion: 1.34.2-r6
-  status: outdated
-  summary: Kubernetes - kube-controller-manager (OpenRC init scripts)
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_23
-  subrepo: community
-  srcname: kubernetes
-  binname: kube-proxy
-  visiblename: kube-proxy
-  version: 1.34.2
-  origversion: 1.34.2-r6
-  status: outdated
-  summary: Kubernetes - kube-proxy
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_23
-  subrepo: community
-  srcname: kubernetes
-  binname: kube-proxy-openrc
-  visiblename: kube-proxy-openrc
-  version: 1.34.2
-  origversion: 1.34.2-r6
-  status: outdated
-  summary: Kubernetes - kube-proxy (OpenRC init scripts)
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_23
-  subrepo: community
-  srcname: kubernetes
-  binname: kube-scheduler
-  visiblename: kube-scheduler
-  version: 1.34.2
-  origversion: 1.34.2-r6
-  status: outdated
-  summary: Kubernetes - kube-scheduler
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_23
-  subrepo: community
-  srcname: kubernetes
-  binname: kube-scheduler-openrc
-  visiblename: kube-scheduler-openrc
-  version: 1.34.2
-  origversion: 1.34.2-r6
-  status: outdated
-  summary: Kubernetes - kube-scheduler (OpenRC init scripts)
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_23
-  subrepo: community
-  srcname: kubernetes
-  binname: kubeadm
-  visiblename: kubeadm
-  version: 1.34.2
-  origversion: 1.34.2-r6
-  status: outdated
-  summary: Kubernetes - kubeadm
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_23
-  subrepo: community
-  srcname: kubernetes
-  binname: kubeadm-bash-completion
-  visiblename: kubeadm-bash-completion
-  version: 1.34.2
-  origversion: 1.34.2-r6
-  status: outdated
-  summary: Bash completions for kubeadm
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_23
-  subrepo: community
-  srcname: kubernetes
-  binname: kubeadm-zsh-completion
-  visiblename: kubeadm-zsh-completion
-  version: 1.34.2
-  origversion: 1.34.2-r6
-  status: outdated
-  summary: Zsh completions for kubeadm
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_23
-  subrepo: community
-  srcname: kubernetes
-  binname: kubectl
-  visiblename: kubectl
-  version: 1.34.2
-  origversion: 1.34.2-r6
-  status: outdated
-  summary: Kubernetes - kubectl
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_23
-  subrepo: community
-  srcname: kubernetes
-  binname: kubectl-bash-completion
-  visiblename: kubectl-bash-completion
-  version: 1.34.2
-  origversion: 1.34.2-r6
-  status: outdated
-  summary: Bash completions for kubectl
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_23
-  subrepo: community
-  srcname: kubernetes
-  binname: kubectl-convert
-  visiblename: kubectl-convert
-  version: 1.34.2
-  origversion: 1.34.2-r6
-  status: outdated
-  summary: Kubernetes - kubectl-convert
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_23
-  subrepo: community
-  srcname: kubernetes
-  binname: kubectl-zsh-completion
-  visiblename: kubectl-zsh-completion
-  version: 1.34.2
-  origversion: 1.34.2-r6
-  status: outdated
-  summary: Zsh completions for kubectl
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_23
-  subrepo: community
-  srcname: kubernetes
-  binname: kubelet
-  visiblename: kubelet
-  version: 1.34.2
-  origversion: 1.34.2-r6
-  status: outdated
-  summary: Kubernetes - kubelet
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_23
-  subrepo: community
-  srcname: kubernetes
-  binname: kubelet-openrc
-  visiblename: kubelet-openrc
-  version: 1.34.2
-  origversion: 1.34.2-r6
-  status: outdated
-  summary: Kubernetes - kubelet (OpenRC init scripts)
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_23
-  subrepo: community
-  srcname: kubernetes
-  binname: kubernetes
-  visiblename: kubernetes
-  version: 1.34.2
-  origversion: 1.34.2-r6
-  status: outdated
-  summary: Container Cluster Manager
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_24
-  subrepo: community
-  srcname: kubernetes
-  binname: kube-apiserver
-  visiblename: kube-apiserver
-  version: 1.36.1
-  origversion: 1.36.1-r2
-  status: outdated
-  summary: Kubernetes - kube-apiserver
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_24
-  subrepo: community
-  srcname: kubernetes
-  binname: kube-apiserver-openrc
-  visiblename: kube-apiserver-openrc
-  version: 1.36.1
-  origversion: 1.36.1-r2
-  status: outdated
-  summary: Kubernetes - kube-apiserver (OpenRC init scripts)
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_24
-  subrepo: community
-  srcname: kubernetes
-  binname: kube-controller-manager
-  visiblename: kube-controller-manager
-  version: 1.36.1
-  origversion: 1.36.1-r2
-  status: outdated
-  summary: Kubernetes - kube-controller-manager
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_24
-  subrepo: community
-  srcname: kubernetes
-  binname: kube-controller-manager-openrc
-  visiblename: kube-controller-manager-openrc
-  version: 1.36.1
-  origversion: 1.36.1-r2
-  status: outdated
-  summary: Kubernetes - kube-controller-manager (OpenRC init scripts)
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_24
-  subrepo: community
-  srcname: kubernetes
-  binname: kube-proxy
-  visiblename: kube-proxy
-  version: 1.36.1
-  origversion: 1.36.1-r2
-  status: outdated
-  summary: Kubernetes - kube-proxy
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_24
-  subrepo: community
-  srcname: kubernetes
-  binname: kube-proxy-openrc
-  visiblename: kube-proxy-openrc
-  version: 1.36.1
-  origversion: 1.36.1-r2
-  status: outdated
-  summary: Kubernetes - kube-proxy (OpenRC init scripts)
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_24
-  subrepo: community
-  srcname: kubernetes
-  binname: kube-scheduler
-  visiblename: kube-scheduler
-  version: 1.36.1
-  origversion: 1.36.1-r2
-  status: outdated
-  summary: Kubernetes - kube-scheduler
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_24
-  subrepo: community
-  srcname: kubernetes
-  binname: kube-scheduler-openrc
-  visiblename: kube-scheduler-openrc
-  version: 1.36.1
-  origversion: 1.36.1-r2
-  status: outdated
-  summary: Kubernetes - kube-scheduler (OpenRC init scripts)
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_24
-  subrepo: community
-  srcname: kubernetes
-  binname: kubeadm
-  visiblename: kubeadm
-  version: 1.36.1
-  origversion: 1.36.1-r2
-  status: outdated
-  summary: Kubernetes - kubeadm
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_24
-  subrepo: community
-  srcname: kubernetes
-  binname: kubeadm-bash-completion
-  visiblename: kubeadm-bash-completion
-  version: 1.36.1
-  origversion: 1.36.1-r2
-  status: outdated
-  summary: Bash completions for kubeadm
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_24
-  subrepo: community
-  srcname: kubernetes
-  binname: kubeadm-zsh-completion
-  visiblename: kubeadm-zsh-completion
-  version: 1.36.1
-  origversion: 1.36.1-r2
-  status: outdated
-  summary: Zsh completions for kubeadm
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_24
-  subrepo: community
-  srcname: kubernetes
-  binname: kubectl
-  visiblename: kubectl
-  version: 1.36.1
-  origversion: 1.36.1-r2
-  status: outdated
-  summary: Kubernetes - kubectl
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_24
-  subrepo: community
-  srcname: kubernetes
-  binname: kubectl-bash-completion
-  visiblename: kubectl-bash-completion
-  version: 1.36.1
-  origversion: 1.36.1-r2
-  status: outdated
-  summary: Bash completions for kubectl
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_24
-  subrepo: community
-  srcname: kubernetes
-  binname: kubectl-convert
-  visiblename: kubectl-convert
-  version: 1.36.1
-  origversion: 1.36.1-r2
-  status: outdated
-  summary: Kubernetes - kubectl-convert
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_24
-  subrepo: community
-  srcname: kubernetes
-  binname: kubectl-zsh-completion
-  visiblename: kubectl-zsh-completion
-  version: 1.36.1
-  origversion: 1.36.1-r2
-  status: outdated
-  summary: Zsh completions for kubectl
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_24
-  subrepo: community
-  srcname: kubernetes
-  binname: kubelet
-  visiblename: kubelet
-  version: 1.36.1
-  origversion: 1.36.1-r2
-  status: outdated
-  summary: Kubernetes - kubelet
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_24
-  subrepo: community
-  srcname: kubernetes
-  binname: kubelet-openrc
-  visiblename: kubelet-openrc
-  version: 1.36.1
-  origversion: 1.36.1-r2
-  status: outdated
-  summary: Kubernetes - kubelet (OpenRC init scripts)
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_24
-  subrepo: community
-  srcname: kubernetes
-  binname: kubernetes
-  visiblename: kubernetes
-  version: 1.36.1
-  origversion: 1.36.1-r2
-  status: outdated
-  summary: Container Cluster Manager
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_edge
-  subrepo: community
-  srcname: kubernetes
-  binname: kube-apiserver
-  visiblename: kube-apiserver
-  version: 1.37.1
-  origversion: 1.37.1-r1
-  status: outdated
-  summary: Kubernetes - kube-apiserver
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_edge
-  subrepo: community
-  srcname: kubernetes
-  binname: kube-apiserver-openrc
-  visiblename: kube-apiserver-openrc
-  version: 1.37.1
-  origversion: 1.37.1-r1
-  status: outdated
-  summary: Kubernetes - kube-apiserver (OpenRC init scripts)
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_edge
-  subrepo: community
-  srcname: kubernetes
-  binname: kube-controller-manager
-  visiblename: kube-controller-manager
-  version: 1.37.1
-  origversion: 1.37.1-r1
-  status: outdated
-  summary: Kubernetes - kube-controller-manager
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_edge
-  subrepo: community
-  srcname: kubernetes
-  binname: kube-controller-manager-openrc
-  visiblename: kube-controller-manager-openrc
-  version: 1.37.1
-  origversion: 1.37.1-r1
-  status: outdated
-  summary: Kubernetes - kube-controller-manager (OpenRC init scripts)
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_edge
-  subrepo: community
-  srcname: kubernetes
-  binname: kube-proxy
-  visiblename: kube-proxy
-  version: 1.37.1
-  origversion: 1.37.1-r1
-  status: outdated
-  summary: Kubernetes - kube-proxy
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_edge
-  subrepo: community
-  srcname: kubernetes
-  binname: kube-proxy-openrc
-  visiblename: kube-proxy-openrc
-  version: 1.37.1
-  origversion: 1.37.1-r1
-  status: outdated
-  summary: Kubernetes - kube-proxy (OpenRC init scripts)
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_edge
-  subrepo: community
-  srcname: kubernetes
-  binname: kube-scheduler
-  visiblename: kube-scheduler
-  version: 1.37.1
-  origversion: 1.37.1-r1
-  status: outdated
-  summary: Kubernetes - kube-scheduler
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_edge
-  subrepo: community
-  srcname: kubernetes
-  binname: kube-scheduler-openrc
-  visiblename: kube-scheduler-openrc
-  version: 1.37.1
-  origversion: 1.37.1-r1
-  status: outdated
-  summary: Kubernetes - kube-scheduler (OpenRC init scripts)
-  maintainers:
-    - fcolista@alpinelinux.org
+  summary: An agent that runs on each node in a Kubernetes cluster making sure that containers are running in a Pod
   licenses:
     - Apache-2.0
 - repo: manjaro_unstable
@@ -1536,13 +42,1610 @@
   summary: A command line tool for communicating with a Kubernetes API server
   licenses:
     - Apache-2.0
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: kubernetes
+  binname: kube-scheduler
+  visiblename: kube-scheduler
+  version: 1.37.2
+  origversion: 1.37.2-1
+  status: outdated
+  summary: Kubernetes control plane component watching over pods on nodes
+  licenses:
+    - Apache-2.0
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: kubernetes
+  binname: kubeadm
+  visiblename: kubeadm
+  version: 1.37.2
+  origversion: 1.37.2-1
+  status: outdated
+  summary: A tool for quickly installing Kubernetes and setting up a secure cluster
+  licenses:
+    - Apache-2.0
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: kubernetes
+  binname: kubernetes-control-plane-common
+  visiblename: kubernetes-control-plane-common
+  version: 1.37.2
+  origversion: 1.37.2-1
+  status: outdated
+  summary: Common files for Kubernetes control plane packages
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_24_05
+  srcname: kubectl
+  visiblename: kubectl
+  version: 1.30.1
+  origversion: null
+  status: outdated
+  summary: Kubernetes CLI
+  maintainers:
+    - write@ownrisk.dk
+    - jaka@x-truder.net
+    - mail@saschagrunert.de
+    - sbrofeldt@gmail.com
+  licenses:
+    - Apache-2.0
+- repo: parrot
+  subrepo: parrot/main
+  srcname: kubernetes
+  binnames:
+    - kubectl
+    - golang-k8s-kubectl-dev
+    - kubernetes-client
+  visiblename: kubernetes
+  version: 1.32.3
+  origversion: 1.32.3+ds-2
+  status: outdated
+  maintainers:
+    - team+kubernetes@tracker.debian.org
+    - arthurbdiniz@gmail.com
+    - ocsi@debian.org
+  categories:
+    - misc
+- repo: wakemeops
+  subrepo: devops
+  binname: kubectl
+  visiblename: kubectl
+  version: 1.31.1
+  origversion: 1.31.1-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: parabola
+  subrepo: extra
+  srcname: kubernetes
+  binname: kube-apiserver
+  visiblename: kube-apiserver
+  version: 1.37.2
+  origversion: 1.37.2-1
+  status: outdated
+  summary: Kubernetes control plane component exposing the Kubernetes API
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_19
+  subrepo: community
+  srcname: kubernetes
+  binname: kube-apiserver
+  visiblename: kube-apiserver
+  version: 1.28.4
+  origversion: 1.28.4-r3
+  status: outdated
+  summary: Kubernetes - kube-apiserver
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: wakemeops
+  subrepo: devops
+  binname: kubectl
+  visiblename: kubectl
+  version: 1.31.0
+  origversion: 1.31.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: aerynos
+  srcname: kubectl
+  visiblename: kubectl
+  version: 1.37.3
+  origversion: null
+  status: newest
+  summary: Command line interface for running commands against Kubernetes clusters
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_19
+  subrepo: community
+  srcname: kubernetes
+  binname: kube-apiserver-openrc
+  visiblename: kube-apiserver-openrc
+  version: 1.28.4
+  origversion: 1.28.4-r3
+  status: outdated
+  summary: Kubernetes - kube-apiserver (OpenRC init scripts)
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_19
+  subrepo: community
+  srcname: kubernetes
+  binname: kube-controller-manager
+  visiblename: kube-controller-manager
+  version: 1.28.4
+  origversion: 1.28.4-r3
+  status: outdated
+  summary: Kubernetes - kube-controller-manager
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_19
+  subrepo: community
+  srcname: kubernetes
+  binname: kube-controller-manager-openrc
+  visiblename: kube-controller-manager-openrc
+  version: 1.28.4
+  origversion: 1.28.4-r3
+  status: outdated
+  summary: Kubernetes - kube-controller-manager (OpenRC init scripts)
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_19
+  subrepo: community
+  srcname: kubernetes
+  binname: kube-proxy
+  visiblename: kube-proxy
+  version: 1.28.4
+  origversion: 1.28.4-r3
+  status: outdated
+  summary: Kubernetes - kube-proxy
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_19
+  subrepo: community
+  srcname: kubernetes
+  binname: kube-proxy-openrc
+  visiblename: kube-proxy-openrc
+  version: 1.28.4
+  origversion: 1.28.4-r3
+  status: outdated
+  summary: Kubernetes - kube-proxy (OpenRC init scripts)
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_19
+  subrepo: community
+  srcname: kubernetes
+  binname: kube-scheduler
+  visiblename: kube-scheduler
+  version: 1.28.4
+  origversion: 1.28.4-r3
+  status: outdated
+  summary: Kubernetes - kube-scheduler
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_19
+  subrepo: community
+  srcname: kubernetes
+  binname: kube-scheduler-openrc
+  visiblename: kube-scheduler-openrc
+  version: 1.28.4
+  origversion: 1.28.4-r3
+  status: outdated
+  summary: Kubernetes - kube-scheduler (OpenRC init scripts)
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_19
+  subrepo: community
+  srcname: kubernetes
+  binname: kubeadm
+  visiblename: kubeadm
+  version: 1.28.4
+  origversion: 1.28.4-r3
+  status: outdated
+  summary: Kubernetes - kubeadm
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_19
+  subrepo: community
+  srcname: kubernetes
+  binname: kubeadm-bash-completion
+  visiblename: kubeadm-bash-completion
+  version: 1.28.4
+  origversion: 1.28.4-r3
+  status: outdated
+  summary: Bash completions for kubeadm
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_19
+  subrepo: community
+  srcname: kubernetes
+  binname: kubeadm-zsh-completion
+  visiblename: kubeadm-zsh-completion
+  version: 1.28.4
+  origversion: 1.28.4-r3
+  status: outdated
+  summary: Zsh completions for kubeadm
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_19
+  subrepo: community
+  srcname: kubernetes
+  binname: kubectl
+  visiblename: kubectl
+  version: 1.28.4
+  origversion: 1.28.4-r3
+  status: outdated
+  summary: Kubernetes - kubectl
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_19
+  subrepo: community
+  srcname: kubernetes
+  binname: kubectl-bash-completion
+  visiblename: kubectl-bash-completion
+  version: 1.28.4
+  origversion: 1.28.4-r3
+  status: outdated
+  summary: Bash completions for kubectl
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_19
+  subrepo: community
+  srcname: kubernetes
+  binname: kubectl-zsh-completion
+  visiblename: kubectl-zsh-completion
+  version: 1.28.4
+  origversion: 1.28.4-r3
+  status: outdated
+  summary: Zsh completions for kubectl
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_19
+  subrepo: community
+  srcname: kubernetes
+  binname: kubelet
+  visiblename: kubelet
+  version: 1.28.4
+  origversion: 1.28.4-r3
+  status: outdated
+  summary: Kubernetes - kubelet
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_19
+  subrepo: community
+  srcname: kubernetes
+  binname: kubelet-openrc
+  visiblename: kubelet-openrc
+  version: 1.28.4
+  origversion: 1.28.4-r3
+  status: outdated
+  summary: Kubernetes - kubelet (OpenRC init scripts)
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_19
+  subrepo: community
+  srcname: kubernetes
+  binname: kubernetes
+  visiblename: kubernetes
+  version: 1.28.4
+  origversion: 1.28.4-r3
+  status: outdated
+  summary: Container Cluster Manager
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_20
+  subrepo: community
+  srcname: kubernetes
+  binname: kube-apiserver
+  visiblename: kube-apiserver
+  version: 1.30.9
+  origversion: 1.30.9-r0
+  status: outdated
+  summary: Kubernetes - kube-apiserver
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_20
+  subrepo: community
+  srcname: kubernetes
+  binname: kube-apiserver-openrc
+  visiblename: kube-apiserver-openrc
+  version: 1.30.9
+  origversion: 1.30.9-r0
+  status: outdated
+  summary: Kubernetes - kube-apiserver (OpenRC init scripts)
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_20
+  subrepo: community
+  srcname: kubernetes
+  binname: kube-controller-manager
+  visiblename: kube-controller-manager
+  version: 1.30.9
+  origversion: 1.30.9-r0
+  status: outdated
+  summary: Kubernetes - kube-controller-manager
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_20
+  subrepo: community
+  srcname: kubernetes
+  binname: kube-controller-manager-openrc
+  visiblename: kube-controller-manager-openrc
+  version: 1.30.9
+  origversion: 1.30.9-r0
+  status: outdated
+  summary: Kubernetes - kube-controller-manager (OpenRC init scripts)
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_20
+  subrepo: community
+  srcname: kubernetes
+  binname: kube-proxy
+  visiblename: kube-proxy
+  version: 1.30.9
+  origversion: 1.30.9-r0
+  status: outdated
+  summary: Kubernetes - kube-proxy
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_20
+  subrepo: community
+  srcname: kubernetes
+  binname: kube-proxy-openrc
+  visiblename: kube-proxy-openrc
+  version: 1.30.9
+  origversion: 1.30.9-r0
+  status: outdated
+  summary: Kubernetes - kube-proxy (OpenRC init scripts)
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_20
+  subrepo: community
+  srcname: kubernetes
+  binname: kube-scheduler
+  visiblename: kube-scheduler
+  version: 1.30.9
+  origversion: 1.30.9-r0
+  status: outdated
+  summary: Kubernetes - kube-scheduler
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_20
+  subrepo: community
+  srcname: kubernetes
+  binname: kube-scheduler-openrc
+  visiblename: kube-scheduler-openrc
+  version: 1.30.9
+  origversion: 1.30.9-r0
+  status: outdated
+  summary: Kubernetes - kube-scheduler (OpenRC init scripts)
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_20
+  subrepo: community
+  srcname: kubernetes
+  binname: kubeadm
+  visiblename: kubeadm
+  version: 1.30.9
+  origversion: 1.30.9-r0
+  status: outdated
+  summary: Kubernetes - kubeadm
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_20
+  subrepo: community
+  srcname: kubernetes
+  binname: kubeadm-bash-completion
+  visiblename: kubeadm-bash-completion
+  version: 1.30.9
+  origversion: 1.30.9-r0
+  status: outdated
+  summary: Bash completions for kubeadm
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_22
+  subrepo: community
+  srcname: kubernetes
+  binname: kubelet
+  visiblename: kubelet
+  version: 1.33.1
+  origversion: 1.33.1-r5
+  status: outdated
+  summary: Kubernetes - kubelet
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_20
+  subrepo: community
+  srcname: kubernetes
+  binname: kubeadm-zsh-completion
+  visiblename: kubeadm-zsh-completion
+  version: 1.30.9
+  origversion: 1.30.9-r0
+  status: outdated
+  summary: Zsh completions for kubeadm
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_20
+  subrepo: community
+  srcname: kubernetes
+  binname: kubectl
+  visiblename: kubectl
+  version: 1.30.9
+  origversion: 1.30.9-r0
+  status: outdated
+  summary: Kubernetes - kubectl
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_20
+  subrepo: community
+  srcname: kubernetes
+  binname: kubectl-bash-completion
+  visiblename: kubectl-bash-completion
+  version: 1.30.9
+  origversion: 1.30.9-r0
+  status: outdated
+  summary: Bash completions for kubectl
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_20
+  subrepo: community
+  srcname: kubernetes
+  binname: kubectl-zsh-completion
+  visiblename: kubectl-zsh-completion
+  version: 1.30.9
+  origversion: 1.30.9-r0
+  status: outdated
+  summary: Zsh completions for kubectl
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_20
+  subrepo: community
+  srcname: kubernetes
+  binname: kubelet
+  visiblename: kubelet
+  version: 1.30.9
+  origversion: 1.30.9-r0
+  status: outdated
+  summary: Kubernetes - kubelet
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_20
+  subrepo: community
+  srcname: kubernetes
+  binname: kubelet-openrc
+  visiblename: kubelet-openrc
+  version: 1.30.9
+  origversion: 1.30.9-r0
+  status: outdated
+  summary: Kubernetes - kubelet (OpenRC init scripts)
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_20
+  subrepo: community
+  srcname: kubernetes
+  binname: kubernetes
+  visiblename: kubernetes
+  version: 1.30.9
+  origversion: 1.30.9-r0
+  status: outdated
+  summary: Container Cluster Manager
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_21
+  subrepo: community
+  srcname: kubernetes
+  binname: kube-apiserver
+  visiblename: kube-apiserver
+  version: 1.31.5
+  origversion: 1.31.5-r3
+  status: outdated
+  summary: Kubernetes - kube-apiserver
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_21
+  subrepo: community
+  srcname: kubernetes
+  binname: kube-apiserver-openrc
+  visiblename: kube-apiserver-openrc
+  version: 1.31.5
+  origversion: 1.31.5-r3
+  status: outdated
+  summary: Kubernetes - kube-apiserver (OpenRC init scripts)
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_21
+  subrepo: community
+  srcname: kubernetes
+  binname: kube-controller-manager
+  visiblename: kube-controller-manager
+  version: 1.31.5
+  origversion: 1.31.5-r3
+  status: outdated
+  summary: Kubernetes - kube-controller-manager
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_21
+  subrepo: community
+  srcname: kubernetes
+  binname: kube-controller-manager-openrc
+  visiblename: kube-controller-manager-openrc
+  version: 1.31.5
+  origversion: 1.31.5-r3
+  status: outdated
+  summary: Kubernetes - kube-controller-manager (OpenRC init scripts)
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_21
+  subrepo: community
+  srcname: kubernetes
+  binname: kube-proxy
+  visiblename: kube-proxy
+  version: 1.31.5
+  origversion: 1.31.5-r3
+  status: outdated
+  summary: Kubernetes - kube-proxy
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_21
+  subrepo: community
+  srcname: kubernetes
+  binname: kube-proxy-openrc
+  visiblename: kube-proxy-openrc
+  version: 1.31.5
+  origversion: 1.31.5-r3
+  status: outdated
+  summary: Kubernetes - kube-proxy (OpenRC init scripts)
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_21
+  subrepo: community
+  srcname: kubernetes
+  binname: kube-scheduler
+  visiblename: kube-scheduler
+  version: 1.31.5
+  origversion: 1.31.5-r3
+  status: outdated
+  summary: Kubernetes - kube-scheduler
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_21
+  subrepo: community
+  srcname: kubernetes
+  binname: kube-scheduler-openrc
+  visiblename: kube-scheduler-openrc
+  version: 1.31.5
+  origversion: 1.31.5-r3
+  status: outdated
+  summary: Kubernetes - kube-scheduler (OpenRC init scripts)
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_21
+  subrepo: community
+  srcname: kubernetes
+  binname: kubeadm
+  visiblename: kubeadm
+  version: 1.31.5
+  origversion: 1.31.5-r3
+  status: outdated
+  summary: Kubernetes - kubeadm
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_21
+  subrepo: community
+  srcname: kubernetes
+  binname: kubeadm-bash-completion
+  visiblename: kubeadm-bash-completion
+  version: 1.31.5
+  origversion: 1.31.5-r3
+  status: outdated
+  summary: Bash completions for kubeadm
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_21
+  subrepo: community
+  srcname: kubernetes
+  binname: kubeadm-zsh-completion
+  visiblename: kubeadm-zsh-completion
+  version: 1.31.5
+  origversion: 1.31.5-r3
+  status: outdated
+  summary: Zsh completions for kubeadm
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_21
+  subrepo: community
+  srcname: kubernetes
+  binname: kubectl
+  visiblename: kubectl
+  version: 1.31.5
+  origversion: 1.31.5-r3
+  status: outdated
+  summary: Kubernetes - kubectl
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_21
+  subrepo: community
+  srcname: kubernetes
+  binname: kubectl-bash-completion
+  visiblename: kubectl-bash-completion
+  version: 1.31.5
+  origversion: 1.31.5-r3
+  status: outdated
+  summary: Bash completions for kubectl
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_21
+  subrepo: community
+  srcname: kubernetes
+  binname: kubectl-convert
+  visiblename: kubectl-convert
+  version: 1.31.5
+  origversion: 1.31.5-r3
+  status: outdated
+  summary: Kubernetes - kubectl-convert
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_21
+  subrepo: community
+  srcname: kubernetes
+  binname: kubectl-zsh-completion
+  visiblename: kubectl-zsh-completion
+  version: 1.31.5
+  origversion: 1.31.5-r3
+  status: outdated
+  summary: Zsh completions for kubectl
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_21
+  subrepo: community
+  srcname: kubernetes
+  binname: kubelet
+  visiblename: kubelet
+  version: 1.31.5
+  origversion: 1.31.5-r3
+  status: outdated
+  summary: Kubernetes - kubelet
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_21
+  subrepo: community
+  srcname: kubernetes
+  binname: kubelet-openrc
+  visiblename: kubelet-openrc
+  version: 1.31.5
+  origversion: 1.31.5-r3
+  status: outdated
+  summary: Kubernetes - kubelet (OpenRC init scripts)
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_21
+  subrepo: community
+  srcname: kubernetes
+  binname: kubernetes
+  visiblename: kubernetes
+  version: 1.31.5
+  origversion: 1.31.5-r3
+  status: outdated
+  summary: Container Cluster Manager
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_22
+  subrepo: community
+  srcname: kubernetes
+  binname: kube-apiserver
+  visiblename: kube-apiserver
+  version: 1.33.1
+  origversion: 1.33.1-r5
+  status: outdated
+  summary: Kubernetes - kube-apiserver
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_22
+  subrepo: community
+  srcname: kubernetes
+  binname: kube-apiserver-openrc
+  visiblename: kube-apiserver-openrc
+  version: 1.33.1
+  origversion: 1.33.1-r5
+  status: outdated
+  summary: Kubernetes - kube-apiserver (OpenRC init scripts)
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_22
+  subrepo: community
+  srcname: kubernetes
+  binname: kube-controller-manager
+  visiblename: kube-controller-manager
+  version: 1.33.1
+  origversion: 1.33.1-r5
+  status: outdated
+  summary: Kubernetes - kube-controller-manager
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_22
+  subrepo: community
+  srcname: kubernetes
+  binname: kube-controller-manager-openrc
+  visiblename: kube-controller-manager-openrc
+  version: 1.33.1
+  origversion: 1.33.1-r5
+  status: outdated
+  summary: Kubernetes - kube-controller-manager (OpenRC init scripts)
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_22
+  subrepo: community
+  srcname: kubernetes
+  binname: kube-proxy
+  visiblename: kube-proxy
+  version: 1.33.1
+  origversion: 1.33.1-r5
+  status: outdated
+  summary: Kubernetes - kube-proxy
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_22
+  subrepo: community
+  srcname: kubernetes
+  binname: kube-proxy-openrc
+  visiblename: kube-proxy-openrc
+  version: 1.33.1
+  origversion: 1.33.1-r5
+  status: outdated
+  summary: Kubernetes - kube-proxy (OpenRC init scripts)
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_22
+  subrepo: community
+  srcname: kubernetes
+  binname: kube-scheduler
+  visiblename: kube-scheduler
+  version: 1.33.1
+  origversion: 1.33.1-r5
+  status: outdated
+  summary: Kubernetes - kube-scheduler
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_22
+  subrepo: community
+  srcname: kubernetes
+  binname: kube-scheduler-openrc
+  visiblename: kube-scheduler-openrc
+  version: 1.33.1
+  origversion: 1.33.1-r5
+  status: outdated
+  summary: Kubernetes - kube-scheduler (OpenRC init scripts)
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_22
+  subrepo: community
+  srcname: kubernetes
+  binname: kubeadm
+  visiblename: kubeadm
+  version: 1.33.1
+  origversion: 1.33.1-r5
+  status: outdated
+  summary: Kubernetes - kubeadm
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_22
+  subrepo: community
+  srcname: kubernetes
+  binname: kubeadm-bash-completion
+  visiblename: kubeadm-bash-completion
+  version: 1.33.1
+  origversion: 1.33.1-r5
+  status: outdated
+  summary: Bash completions for kubeadm
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_22
+  subrepo: community
+  srcname: kubernetes
+  binname: kubeadm-zsh-completion
+  visiblename: kubeadm-zsh-completion
+  version: 1.33.1
+  origversion: 1.33.1-r5
+  status: outdated
+  summary: Zsh completions for kubeadm
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_22
+  subrepo: community
+  srcname: kubernetes
+  binname: kubectl
+  visiblename: kubectl
+  version: 1.33.1
+  origversion: 1.33.1-r5
+  status: outdated
+  summary: Kubernetes - kubectl
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_22
+  subrepo: community
+  srcname: kubernetes
+  binname: kubectl-bash-completion
+  visiblename: kubectl-bash-completion
+  version: 1.33.1
+  origversion: 1.33.1-r5
+  status: outdated
+  summary: Bash completions for kubectl
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_22
+  subrepo: community
+  srcname: kubernetes
+  binname: kubectl-convert
+  visiblename: kubectl-convert
+  version: 1.33.1
+  origversion: 1.33.1-r5
+  status: outdated
+  summary: Kubernetes - kubectl-convert
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_22
+  subrepo: community
+  srcname: kubernetes
+  binname: kubectl-zsh-completion
+  visiblename: kubectl-zsh-completion
+  version: 1.33.1
+  origversion: 1.33.1-r5
+  status: outdated
+  summary: Zsh completions for kubectl
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_22
+  subrepo: community
+  srcname: kubernetes
+  binname: kubelet-openrc
+  visiblename: kubelet-openrc
+  version: 1.33.1
+  origversion: 1.33.1-r5
+  status: outdated
+  summary: Kubernetes - kubelet (OpenRC init scripts)
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_22
+  subrepo: community
+  srcname: kubernetes
+  binname: kubernetes
+  visiblename: kubernetes
+  version: 1.33.1
+  origversion: 1.33.1-r5
+  status: outdated
+  summary: Container Cluster Manager
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_23
+  subrepo: community
+  srcname: kubernetes
+  binname: kube-apiserver
+  visiblename: kube-apiserver
+  version: 1.34.2
+  origversion: 1.34.2-r6
+  status: outdated
+  summary: Kubernetes - kube-apiserver
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_23
+  subrepo: community
+  srcname: kubernetes
+  binname: kube-apiserver-openrc
+  visiblename: kube-apiserver-openrc
+  version: 1.34.2
+  origversion: 1.34.2-r6
+  status: outdated
+  summary: Kubernetes - kube-apiserver (OpenRC init scripts)
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_23
+  subrepo: community
+  srcname: kubernetes
+  binname: kube-controller-manager
+  visiblename: kube-controller-manager
+  version: 1.34.2
+  origversion: 1.34.2-r6
+  status: outdated
+  summary: Kubernetes - kube-controller-manager
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_23
+  subrepo: community
+  srcname: kubernetes
+  binname: kube-controller-manager-openrc
+  visiblename: kube-controller-manager-openrc
+  version: 1.34.2
+  origversion: 1.34.2-r6
+  status: outdated
+  summary: Kubernetes - kube-controller-manager (OpenRC init scripts)
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_23
+  subrepo: community
+  srcname: kubernetes
+  binname: kube-proxy
+  visiblename: kube-proxy
+  version: 1.34.2
+  origversion: 1.34.2-r6
+  status: outdated
+  summary: Kubernetes - kube-proxy
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_23
+  subrepo: community
+  srcname: kubernetes
+  binname: kube-proxy-openrc
+  visiblename: kube-proxy-openrc
+  version: 1.34.2
+  origversion: 1.34.2-r6
+  status: outdated
+  summary: Kubernetes - kube-proxy (OpenRC init scripts)
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_23
+  subrepo: community
+  srcname: kubernetes
+  binname: kube-scheduler
+  visiblename: kube-scheduler
+  version: 1.34.2
+  origversion: 1.34.2-r6
+  status: outdated
+  summary: Kubernetes - kube-scheduler
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_23
+  subrepo: community
+  srcname: kubernetes
+  binname: kube-scheduler-openrc
+  visiblename: kube-scheduler-openrc
+  version: 1.34.2
+  origversion: 1.34.2-r6
+  status: outdated
+  summary: Kubernetes - kube-scheduler (OpenRC init scripts)
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_23
+  subrepo: community
+  srcname: kubernetes
+  binname: kubeadm
+  visiblename: kubeadm
+  version: 1.34.2
+  origversion: 1.34.2-r6
+  status: outdated
+  summary: Kubernetes - kubeadm
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_23
+  subrepo: community
+  srcname: kubernetes
+  binname: kubeadm-bash-completion
+  visiblename: kubeadm-bash-completion
+  version: 1.34.2
+  origversion: 1.34.2-r6
+  status: outdated
+  summary: Bash completions for kubeadm
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_23
+  subrepo: community
+  srcname: kubernetes
+  binname: kubeadm-zsh-completion
+  visiblename: kubeadm-zsh-completion
+  version: 1.34.2
+  origversion: 1.34.2-r6
+  status: outdated
+  summary: Zsh completions for kubeadm
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_23
+  subrepo: community
+  srcname: kubernetes
+  binname: kubectl
+  visiblename: kubectl
+  version: 1.34.2
+  origversion: 1.34.2-r6
+  status: outdated
+  summary: Kubernetes - kubectl
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_23
+  subrepo: community
+  srcname: kubernetes
+  binname: kubectl-bash-completion
+  visiblename: kubectl-bash-completion
+  version: 1.34.2
+  origversion: 1.34.2-r6
+  status: outdated
+  summary: Bash completions for kubectl
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_23
+  subrepo: community
+  srcname: kubernetes
+  binname: kubectl-convert
+  visiblename: kubectl-convert
+  version: 1.34.2
+  origversion: 1.34.2-r6
+  status: outdated
+  summary: Kubernetes - kubectl-convert
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_23
+  subrepo: community
+  srcname: kubernetes
+  binname: kubectl-zsh-completion
+  visiblename: kubectl-zsh-completion
+  version: 1.34.2
+  origversion: 1.34.2-r6
+  status: outdated
+  summary: Zsh completions for kubectl
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_23
+  subrepo: community
+  srcname: kubernetes
+  binname: kubelet
+  visiblename: kubelet
+  version: 1.34.2
+  origversion: 1.34.2-r6
+  status: outdated
+  summary: Kubernetes - kubelet
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_23
+  subrepo: community
+  srcname: kubernetes
+  binname: kubelet-openrc
+  visiblename: kubelet-openrc
+  version: 1.34.2
+  origversion: 1.34.2-r6
+  status: outdated
+  summary: Kubernetes - kubelet (OpenRC init scripts)
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_23
+  subrepo: community
+  srcname: kubernetes
+  binname: kubernetes
+  visiblename: kubernetes
+  version: 1.34.2
+  origversion: 1.34.2-r6
+  status: outdated
+  summary: Container Cluster Manager
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_24
+  subrepo: community
+  srcname: kubernetes
+  binname: kube-apiserver
+  visiblename: kube-apiserver
+  version: 1.36.1
+  origversion: 1.36.1-r2
+  status: outdated
+  summary: Kubernetes - kube-apiserver
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_24
+  subrepo: community
+  srcname: kubernetes
+  binname: kube-apiserver-openrc
+  visiblename: kube-apiserver-openrc
+  version: 1.36.1
+  origversion: 1.36.1-r2
+  status: outdated
+  summary: Kubernetes - kube-apiserver (OpenRC init scripts)
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_24
+  subrepo: community
+  srcname: kubernetes
+  binname: kube-controller-manager
+  visiblename: kube-controller-manager
+  version: 1.36.1
+  origversion: 1.36.1-r2
+  status: outdated
+  summary: Kubernetes - kube-controller-manager
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_24
+  subrepo: community
+  srcname: kubernetes
+  binname: kube-controller-manager-openrc
+  visiblename: kube-controller-manager-openrc
+  version: 1.36.1
+  origversion: 1.36.1-r2
+  status: outdated
+  summary: Kubernetes - kube-controller-manager (OpenRC init scripts)
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_24
+  subrepo: community
+  srcname: kubernetes
+  binname: kube-proxy
+  visiblename: kube-proxy
+  version: 1.36.1
+  origversion: 1.36.1-r2
+  status: outdated
+  summary: Kubernetes - kube-proxy
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_24
+  subrepo: community
+  srcname: kubernetes
+  binname: kube-proxy-openrc
+  visiblename: kube-proxy-openrc
+  version: 1.36.1
+  origversion: 1.36.1-r2
+  status: outdated
+  summary: Kubernetes - kube-proxy (OpenRC init scripts)
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_24
+  subrepo: community
+  srcname: kubernetes
+  binname: kube-scheduler
+  visiblename: kube-scheduler
+  version: 1.36.1
+  origversion: 1.36.1-r2
+  status: outdated
+  summary: Kubernetes - kube-scheduler
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_24
+  subrepo: community
+  srcname: kubernetes
+  binname: kube-scheduler-openrc
+  visiblename: kube-scheduler-openrc
+  version: 1.36.1
+  origversion: 1.36.1-r2
+  status: outdated
+  summary: Kubernetes - kube-scheduler (OpenRC init scripts)
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_24
+  subrepo: community
+  srcname: kubernetes
+  binname: kubeadm
+  visiblename: kubeadm
+  version: 1.36.1
+  origversion: 1.36.1-r2
+  status: outdated
+  summary: Kubernetes - kubeadm
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_edge
+  subrepo: community
+  srcname: kubernetes
+  binname: kube-apiserver-openrc
+  visiblename: kube-apiserver-openrc
+  version: 1.37.2
+  origversion: 1.37.2-r0
+  status: outdated
+  summary: Kubernetes - kube-apiserver (OpenRC init scripts)
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_24
+  subrepo: community
+  srcname: kubernetes
+  binname: kubeadm-bash-completion
+  visiblename: kubeadm-bash-completion
+  version: 1.36.1
+  origversion: 1.36.1-r2
+  status: outdated
+  summary: Bash completions for kubeadm
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_24
+  subrepo: community
+  srcname: kubernetes
+  binname: kubeadm-zsh-completion
+  visiblename: kubeadm-zsh-completion
+  version: 1.36.1
+  origversion: 1.36.1-r2
+  status: outdated
+  summary: Zsh completions for kubeadm
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_24
+  subrepo: community
+  srcname: kubernetes
+  binname: kubectl
+  visiblename: kubectl
+  version: 1.36.1
+  origversion: 1.36.1-r2
+  status: outdated
+  summary: Kubernetes - kubectl
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_24
+  subrepo: community
+  srcname: kubernetes
+  binname: kubectl-bash-completion
+  visiblename: kubectl-bash-completion
+  version: 1.36.1
+  origversion: 1.36.1-r2
+  status: outdated
+  summary: Bash completions for kubectl
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_24
+  subrepo: community
+  srcname: kubernetes
+  binname: kubectl-convert
+  visiblename: kubectl-convert
+  version: 1.36.1
+  origversion: 1.36.1-r2
+  status: outdated
+  summary: Kubernetes - kubectl-convert
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_24
+  subrepo: community
+  srcname: kubernetes
+  binname: kubectl-zsh-completion
+  visiblename: kubectl-zsh-completion
+  version: 1.36.1
+  origversion: 1.36.1-r2
+  status: outdated
+  summary: Zsh completions for kubectl
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_24
+  subrepo: community
+  srcname: kubernetes
+  binname: kubelet
+  visiblename: kubelet
+  version: 1.36.1
+  origversion: 1.36.1-r2
+  status: outdated
+  summary: Kubernetes - kubelet
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_24
+  subrepo: community
+  srcname: kubernetes
+  binname: kubelet-openrc
+  visiblename: kubelet-openrc
+  version: 1.36.1
+  origversion: 1.36.1-r2
+  status: outdated
+  summary: Kubernetes - kubelet (OpenRC init scripts)
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_24
+  subrepo: community
+  srcname: kubernetes
+  binname: kubernetes
+  visiblename: kubernetes
+  version: 1.36.1
+  origversion: 1.36.1-r2
+  status: outdated
+  summary: Container Cluster Manager
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_edge
+  subrepo: community
+  srcname: kubernetes
+  binname: kube-apiserver
+  visiblename: kube-apiserver
+  version: 1.37.2
+  origversion: 1.37.2-r0
+  status: outdated
+  summary: Kubernetes - kube-apiserver
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_edge
+  subrepo: community
+  srcname: kubernetes
+  binname: kube-controller-manager
+  visiblename: kube-controller-manager
+  version: 1.37.2
+  origversion: 1.37.2-r0
+  status: outdated
+  summary: Kubernetes - kube-controller-manager
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_edge
+  subrepo: community
+  srcname: kubernetes
+  binname: kube-controller-manager-openrc
+  visiblename: kube-controller-manager-openrc
+  version: 1.37.2
+  origversion: 1.37.2-r0
+  status: outdated
+  summary: Kubernetes - kube-controller-manager (OpenRC init scripts)
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_edge
+  subrepo: community
+  srcname: kubernetes
+  binname: kube-proxy
+  visiblename: kube-proxy
+  version: 1.37.2
+  origversion: 1.37.2-r0
+  status: outdated
+  summary: Kubernetes - kube-proxy
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_edge
+  subrepo: community
+  srcname: kubernetes
+  binname: kube-proxy-openrc
+  visiblename: kube-proxy-openrc
+  version: 1.37.2
+  origversion: 1.37.2-r0
+  status: outdated
+  summary: Kubernetes - kube-proxy (OpenRC init scripts)
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_edge
+  subrepo: community
+  srcname: kubernetes
+  binname: kube-scheduler
+  visiblename: kube-scheduler
+  version: 1.37.2
+  origversion: 1.37.2-r0
+  status: outdated
+  summary: Kubernetes - kube-scheduler
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_edge
+  subrepo: community
+  srcname: kubernetes
+  binname: kube-scheduler-openrc
+  visiblename: kube-scheduler-openrc
+  version: 1.37.2
+  origversion: 1.37.2-r0
+  status: outdated
+  summary: Kubernetes - kube-scheduler (OpenRC init scripts)
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_edge
+  subrepo: community
+  srcname: kubernetes
+  binname: kubeadm
+  visiblename: kubeadm
+  version: 1.37.2
+  origversion: 1.37.2-r0
+  status: outdated
+  summary: Kubernetes - kubeadm
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
 - repo: alpine_edge
   subrepo: community
   srcname: kubernetes
   binname: kubeadm-bash-completion
   visiblename: kubeadm-bash-completion
-  version: 1.37.1
-  origversion: 1.37.1-r1
+  version: 1.37.2
+  origversion: 1.37.2-r0
   status: outdated
   summary: Bash completions for kubeadm
   maintainers:
@@ -1554,8 +1657,8 @@
   srcname: kubernetes
   binname: kubeadm-zsh-completion
   visiblename: kubeadm-zsh-completion
-  version: 1.37.1
-  origversion: 1.37.1-r1
+  version: 1.37.2
+  origversion: 1.37.2-r0
   status: outdated
   summary: Zsh completions for kubeadm
   maintainers:
@@ -1567,8 +1670,8 @@
   srcname: kubernetes
   binname: kubectl
   visiblename: kubectl
-  version: 1.37.1
-  origversion: 1.37.1-r1
+  version: 1.37.2
+  origversion: 1.37.2-r0
   status: outdated
   summary: Kubernetes - kubectl
   maintainers:
@@ -1580,12 +1683,23 @@
   srcname: kubernetes
   binname: kubectl-bash-completion
   visiblename: kubectl-bash-completion
-  version: 1.37.1
-  origversion: 1.37.1-r1
+  version: 1.37.2
+  origversion: 1.37.2-r0
   status: outdated
   summary: Bash completions for kubectl
   maintainers:
     - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: parabola
+  subrepo: extra
+  srcname: kubernetes
+  binname: kubelet
+  visiblename: kubelet
+  version: 1.37.2
+  origversion: 1.37.2-1
+  status: outdated
+  summary: An agent that runs on each node in a Kubernetes cluster making sure that containers are running in a Pod
   licenses:
     - Apache-2.0
 - repo: alpine_edge
@@ -1593,8 +1707,8 @@
   srcname: kubernetes
   binname: kubectl-convert
   visiblename: kubectl-convert
-  version: 1.37.1
-  origversion: 1.37.1-r1
+  version: 1.37.2
+  origversion: 1.37.2-r0
   status: outdated
   summary: Kubernetes - kubectl-convert
   maintainers:
@@ -1606,8 +1720,8 @@
   srcname: kubernetes
   binname: kubectl-zsh-completion
   visiblename: kubectl-zsh-completion
-  version: 1.37.1
-  origversion: 1.37.1-r1
+  version: 1.37.2
+  origversion: 1.37.2-r0
   status: outdated
   summary: Zsh completions for kubectl
   maintainers:
@@ -1619,8 +1733,8 @@
   srcname: kubernetes
   binname: kubelet
   visiblename: kubelet
-  version: 1.37.1
-  origversion: 1.37.1-r1
+  version: 1.37.2
+  origversion: 1.37.2-r0
   status: outdated
   summary: Kubernetes - kubelet
   maintainers:
@@ -1632,8 +1746,8 @@
   srcname: kubernetes
   binname: kubelet-openrc
   visiblename: kubelet-openrc
-  version: 1.37.1
-  origversion: 1.37.1-r1
+  version: 1.37.2
+  origversion: 1.37.2-r0
   status: outdated
   summary: Kubernetes - kubelet (OpenRC init scripts)
   maintainers:
@@ -1645,26 +1759,14 @@
   srcname: kubernetes
   binname: kubernetes
   visiblename: kubernetes
-  version: 1.37.1
-  origversion: 1.37.1-r1
+  version: 1.37.2
+  origversion: 1.37.2-r0
   status: outdated
   summary: Container Cluster Manager
   maintainers:
     - fcolista@alpinelinux.org
   licenses:
     - Apache-2.0
-- repo: aosc
-  srcname: app-containers/kubernetes
-  binname: kubeadm
-  visiblename: kubeadm
-  version: 1.37.1
-  origversion: 1.37.1-2
-  status: outdated
-  summary: A tool to provide fast paths for creating Kubernetes clusters
-  maintainers:
-    - fallback-mnt-aosc@repology
-  categories:
-    - admin
 - repo: alt_p11
   srcname: kubernetes1.25
   binnames:
@@ -1707,17 +1809,6 @@
     - Apache-2.0
   categories:
     - System/Configuration/Other
-- repo: arch
-  subrepo: extra
-  srcname: kubernetes
-  binname: kubeadm
-  visiblename: kubeadm
-  version: 1.37.2
-  origversion: 1.37.2-1
-  status: outdated
-  summary: A tool for quickly installing Kubernetes and setting up a secure cluster
-  licenses:
-    - Apache-2.0
 - repo: alt_p11
   srcname: kubernetes1.27
   binnames:
@@ -1844,17 +1935,6 @@
     - Apache-2.0
   categories:
     - System/Configuration/Other
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: kubernetes
-  binname: kube-apiserver
-  visiblename: kube-apiserver
-  version: 1.37.2
-  origversion: 1.37.2-1
-  status: outdated
-  summary: Kubernetes control plane component exposing the Kubernetes API
-  licenses:
-    - Apache-2.0
 - repo: alt_p11
   srcname: kubernetes1.33
   binnames:
@@ -2086,6 +2166,18 @@
     - Apache-2.0
   categories:
     - System/Configuration/Other
+- repo: aur
+  srcname: kubeadm-git
+  binname: kubeadm-git
+  visiblename: kubeadm-git
+  version: r39510.124fb61
+  origversion: r39510.124fb61-1
+  status: rolling
+  summary: Tool to create a secure Kubernetes cluster
+  maintainers:
+    - fallback-mnt-aur@repology
+  licenses:
+    - Apache
 - repo: altsisyphus
   srcname: kubernetes1.30
   binnames:
@@ -2193,6 +2285,30 @@
     - System/Configuration/Other
 - repo: aosc
   srcname: app-containers/kubernetes
+  binname: kubeadm
+  visiblename: kubeadm
+  version: 1.37.1
+  origversion: 1.37.1-2
+  status: outdated
+  summary: A tool to provide fast paths for creating Kubernetes clusters
+  maintainers:
+    - fallback-mnt-aosc@repology
+  categories:
+    - admin
+- repo: aosc
+  srcname: app-containers/kubernetes
+  binname: kubectl
+  visiblename: kubectl
+  version: 1.37.1
+  origversion: 1.37.1-2
+  status: outdated
+  summary: A command-line tool to manage Kubernetes instances and resources
+  maintainers:
+    - fallback-mnt-aosc@repology
+  categories:
+    - admin
+- repo: aosc
+  srcname: app-containers/kubernetes
   binname: kubelet
   visiblename: kubelet
   version: 1.37.1
@@ -2217,28 +2333,6 @@
 - repo: arch
   subrepo: extra
   srcname: kubernetes
-  binname: kube-scheduler
-  visiblename: kube-scheduler
-  version: 1.37.2
-  origversion: 1.37.2-1
-  status: outdated
-  summary: Kubernetes control plane component watching over pods on nodes
-  licenses:
-    - Apache-2.0
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: kubernetes
-  binname: kube-scheduler
-  visiblename: kube-scheduler
-  version: 1.37.2
-  origversion: 1.37.2-1
-  status: outdated
-  summary: Kubernetes control plane component watching over pods on nodes
-  licenses:
-    - Apache-2.0
-- repo: arch
-  subrepo: extra
-  srcname: kubernetes
   binname: kubelet
   visiblename: kubelet
   version: 1.37.2
@@ -2250,12 +2344,23 @@
 - repo: arch
   subrepo: extra
   srcname: kubernetes
-  binname: kube-controller-manager
-  visiblename: kube-controller-manager
+  binname: kube-proxy
+  visiblename: kube-proxy
   version: 1.37.2
   origversion: 1.37.2-1
   status: outdated
-  summary: Kubernetes control plane component that runs controller processes
+  summary: Kubernetes network proxy that runs on each node
+  licenses:
+    - Apache-2.0
+- repo: arch
+  subrepo: extra
+  srcname: kubernetes
+  binname: kubeadm
+  visiblename: kubeadm
+  version: 1.37.2
+  origversion: 1.37.2-1
+  status: outdated
+  summary: A tool for quickly installing Kubernetes and setting up a secure cluster
   licenses:
     - Apache-2.0
 - repo: arch
@@ -2272,6 +2377,17 @@
 - repo: arch
   subrepo: extra
   srcname: kubernetes
+  binname: kube-controller-manager
+  visiblename: kube-controller-manager
+  version: 1.37.2
+  origversion: 1.37.2-1
+  status: outdated
+  summary: Kubernetes control plane component that runs controller processes
+  licenses:
+    - Apache-2.0
+- repo: arch
+  subrepo: extra
+  srcname: kubernetes
   binname: kubectl
   visiblename: kubectl
   version: 1.37.2
@@ -2283,12 +2399,12 @@
 - repo: arch
   subrepo: extra
   srcname: kubernetes
-  binname: kube-proxy
-  visiblename: kube-proxy
+  binname: kube-scheduler
+  visiblename: kube-scheduler
   version: 1.37.2
   origversion: 1.37.2-1
   status: outdated
-  summary: Kubernetes network proxy that runs on each node
+  summary: Kubernetes control plane component watching over pods on nodes
   licenses:
     - Apache-2.0
 - repo: aur
@@ -2327,29 +2443,6 @@
     - georgeraven@aur
   licenses:
     - Apache
-- repo: aur
-  srcname: kubeadm-git
-  binname: kubeadm-git
-  visiblename: kubeadm-git
-  version: r39510.124fb61
-  origversion: r39510.124fb61-1
-  status: rolling
-  summary: Tool to create a secure Kubernetes cluster
-  maintainers:
-    - fallback-mnt-aur@repology
-  licenses:
-    - Apache
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: kubernetes
-  binname: kubeadm
-  visiblename: kubeadm
-  version: 1.37.2
-  origversion: 1.37.2-1
-  status: outdated
-  summary: A tool for quickly installing Kubernetes and setting up a secure cluster
-  licenses:
-    - Apache-2.0
 - repo: baulk
   srcname: kubectl
   binname: kubectl
@@ -2682,20 +2775,86 @@
     - Apache-2.0
   categories:
     - Unspecified
-- repo: nix_stable_24_05
-  srcname: kubectl
-  visiblename: kubectl
-  version: 1.30.1
-  origversion: null
-  status: outdated
-  summary: Kubernetes CLI
-  maintainers:
-    - write@ownrisk.dk
-    - jaka@x-truder.net
-    - mail@saschagrunert.de
-    - sbrofeldt@gmail.com
+- repo: fedora_42
+  subrepo: release
+  srcname: kubernetes1.29
+  binnames:
+    - kubernetes1.29
+    - kubernetes1.29-kubeadm
+    - kubernetes1.29-client
+    - kubernetes1.29-systemd
+  visiblename: kubernetes1.29
+  version: 1.29.15
+  origversion: 1.29.15-2.fc42
+  status: legacy
+  summary: Open Source Production-Grade Container Scheduling And Management Platform
   licenses:
     - Apache-2.0
+  categories:
+    - Unspecified
+- repo: fedora_42
+  subrepo: release
+  srcname: kubernetes1.30
+  binnames:
+    - kubernetes1.30
+    - kubernetes1.30-kubeadm
+    - kubernetes1.30-client
+    - kubernetes1.30-systemd
+  visiblename: kubernetes1.30
+  version: 1.30.11
+  origversion: 1.30.11-1.fc42
+  status: legacy
+  summary: Open Source Production-Grade Container Scheduling And Management Platform
+  licenses:
+    - Apache-2.0
+  categories:
+    - Unspecified
+- repo: fedora_42
+  subrepo: release
+  srcname: kubernetes1.31
+  binnames:
+    - kubernetes1.31
+    - kubernetes1.31-kubeadm
+    - kubernetes1.31-client
+    - kubernetes1.31-systemd
+  visiblename: kubernetes1.31
+  version: 1.31.7
+  origversion: 1.31.7-1.fc42
+  status: legacy
+  summary: Open Source Production-Grade Container Scheduling And Management Platform
+  licenses:
+    - Apache-2.0
+  categories:
+    - Unspecified
+- repo: fedora_42
+  subrepo: release
+  srcname: kubernetes1.32
+  binnames:
+    - kubernetes1.32
+    - kubernetes1.32-kubeadm
+    - kubernetes1.32-client
+    - kubernetes1.32-systemd
+  visiblename: kubernetes1.32
+  version: 1.32.3
+  origversion: 1.32.3-1.fc42
+  status: legacy
+  summary: Open Source Production-Grade Container Scheduling And Management Platform
+  licenses:
+    - Apache-2.0
+  categories:
+    - Unspecified
+- repo: freebsd
+  srcname: sysutils/kubectl
+  binname: kubectl
+  visiblename: sysutils/kubectl
+  version: 1.37.2
+  origversion: 1.37.2_1
+  status: outdated
+  summary: Kubernetes command-line tool
+  maintainers:
+    - danilo@freebsd.org
+  categories:
+    - sysutils
 - repo: fedora_42
   subrepo: updates
   srcname: kubernetes1.30
@@ -2796,74 +2955,6 @@
   summary: Open Source Production-Grade Container Scheduling And Management Platform
   licenses:
     - Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND BSD-3-Clause-HP AND CC-BY-4.0 AND ISC AND MIT AND MPL-2.0
-  categories:
-    - Unspecified
-- repo: fedora_42
-  subrepo: release
-  srcname: kubernetes1.29
-  binnames:
-    - kubernetes1.29
-    - kubernetes1.29-kubeadm
-    - kubernetes1.29-client
-    - kubernetes1.29-systemd
-  visiblename: kubernetes1.29
-  version: 1.29.15
-  origversion: 1.29.15-2.fc42
-  status: legacy
-  summary: Open Source Production-Grade Container Scheduling And Management Platform
-  licenses:
-    - Apache-2.0
-  categories:
-    - Unspecified
-- repo: fedora_42
-  subrepo: release
-  srcname: kubernetes1.30
-  binnames:
-    - kubernetes1.30
-    - kubernetes1.30-kubeadm
-    - kubernetes1.30-client
-    - kubernetes1.30-systemd
-  visiblename: kubernetes1.30
-  version: 1.30.11
-  origversion: 1.30.11-1.fc42
-  status: legacy
-  summary: Open Source Production-Grade Container Scheduling And Management Platform
-  licenses:
-    - Apache-2.0
-  categories:
-    - Unspecified
-- repo: fedora_42
-  subrepo: release
-  srcname: kubernetes1.31
-  binnames:
-    - kubernetes1.31
-    - kubernetes1.31-kubeadm
-    - kubernetes1.31-client
-    - kubernetes1.31-systemd
-  visiblename: kubernetes1.31
-  version: 1.31.7
-  origversion: 1.31.7-1.fc42
-  status: legacy
-  summary: Open Source Production-Grade Container Scheduling And Management Platform
-  licenses:
-    - Apache-2.0
-  categories:
-    - Unspecified
-- repo: fedora_42
-  subrepo: release
-  srcname: kubernetes1.32
-  binnames:
-    - kubernetes1.32
-    - kubernetes1.32-kubeadm
-    - kubernetes1.32-client
-    - kubernetes1.32-systemd
-  visiblename: kubernetes1.32
-  version: 1.32.3
-  origversion: 1.32.3-1.fc42
-  status: legacy
-  summary: Open Source Production-Grade Container Scheduling And Management Platform
-  licenses:
-    - Apache-2.0
   categories:
     - Unspecified
 - repo: fedora_43
@@ -2985,20 +3076,6 @@
     - Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND BSD-3-Clause-HP AND ISC AND MIT
   categories:
     - Unspecified
-- repo: nix_stable_24_05
-  srcname: kubectl-convert
-  visiblename: kubectl
-  version: 1.30.1
-  origversion: null
-  status: outdated
-  summary: Kubernetes CLI
-  maintainers:
-    - write@ownrisk.dk
-    - jaka@x-truder.net
-    - mail@saschagrunert.de
-    - sbrofeldt@gmail.com
-  licenses:
-    - Apache-2.0
 - repo: fedora_43
   subrepo: updates
   srcname: kubernetes1.33
@@ -3069,6 +3146,17 @@
     - Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND BSD-3-Clause-HP AND CC-BY-4.0 AND ISC AND MIT AND MPL-2.0
   categories:
     - Unspecified
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: kubernetes
+  binname: kubectl
+  visiblename: kubectl
+  version: 1.37.2
+  origversion: 1.37.2-1
+  status: outdated
+  summary: A command line tool for communicating with a Kubernetes API server
+  licenses:
+    - Apache-2.0
 - repo: fedora_43
   subrepo: updates
   srcname: kubernetes1.37
@@ -3088,23 +3176,6 @@
     - Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND BSD-3-Clause-HP AND CC-BY-4.0 AND ISC AND MIT AND MPL-2.0
   categories:
     - Unspecified
-- repo: gentoo
-  srcname: sys-cluster/kube-controller-manager
-  visiblename: sys-cluster/kube-controller-manager
-  version: 1.37.0
-  origversion: null
-  status: outdated
-  summary: Kubernetes Controller Manager
-  maintainers:
-    - williamh@gentoo.org
-  licenses:
-    - Apache-2.0
-    - BSD
-    - BSD-2
-    - ISC
-    - MIT
-  categories:
-    - sys-cluster
 - repo: fedora_44
   subrepo: updates
   srcname: kubernetes1.33
@@ -3245,6 +3316,89 @@
     - Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND BSD-3-Clause-HP AND CC-BY-4.0 AND ISC AND MIT AND MPL-2.0
   categories:
     - Unspecified
+- repo: parabola
+  subrepo: extra
+  srcname: kubernetes
+  binname: kube-proxy
+  visiblename: kube-proxy
+  version: 1.37.2
+  origversion: 1.37.2-1
+  status: outdated
+  summary: Kubernetes network proxy that runs on each node
+  licenses:
+    - Apache-2.0
+- repo: fedora_45
+  subrepo: updates
+  srcname: kubernetes1.34
+  binnames:
+    - kubernetes1.34
+    - kubernetes1.34-kubeadm
+    - kubernetes1.34-client
+    - kubernetes1.34-systemd
+  visiblename: kubernetes1.34
+  version: 1.34.13
+  origversion: 1.34.13-1.fc45
+  status: legacy
+  summary: Open Source Production-Grade Container Scheduling And Management Platform
+  licenses:
+    - Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND BSD-3-Clause-HP AND CC-BY-4.0 AND ISC AND MIT
+  categories:
+    - Unspecified
+- repo: fedora_45
+  subrepo: updates
+  srcname: kubernetes1.35
+  binnames:
+    - kubernetes1.35
+    - kubernetes1.35-kubeadm
+    - kubernetes1.35-client
+    - kubernetes1.35-systemd
+  visiblename: kubernetes1.35
+  version: 1.35.10
+  origversion: 1.35.10-1.fc45
+  status: legacy
+  summary: Open Source Production-Grade Container Scheduling And Management Platform
+  licenses:
+    - Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND BSD-3-Clause-HP AND CC-BY-4.0 AND ISC AND MIT AND MPL-2.0
+  categories:
+    - Unspecified
+- repo: fedora_45
+  subrepo: updates
+  srcname: kubernetes1.36
+  binnames:
+    - kubernetes1.36
+    - kubernetes1.36-kubeadm
+    - kubernetes1.36-client
+    - kubernetes1.36-systemd
+    - kubernetes1.36-debuginfo
+    - kubernetes1.36-debugsource
+  visiblename: kubernetes1.36
+  version: 1.36.6
+  origversion: 1.36.6-1.fc45
+  status: legacy
+  summary: Open Source Production-Grade Container Scheduling And Management Platform
+  licenses:
+    - Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND BSD-3-Clause-HP AND CC-BY-4.0 AND ISC AND MIT AND MPL-2.0
+  categories:
+    - Unspecified
+- repo: fedora_45
+  subrepo: updates
+  srcname: kubernetes1.37
+  binnames:
+    - kubernetes1.37
+    - kubernetes1.37-kubeadm
+    - kubernetes1.37-client
+    - kubernetes1.37-systemd
+    - kubernetes1.37-debuginfo
+    - kubernetes1.37-debugsource
+  visiblename: kubernetes1.37
+  version: 1.37.3
+  origversion: 1.37.3-1.fc45
+  status: newest
+  summary: Open Source Production-Grade Container Scheduling And Management Platform
+  licenses:
+    - Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND BSD-3-Clause-HP AND CC-BY-4.0 AND ISC AND MIT AND MPL-2.0
+  categories:
+    - Unspecified
 - repo: fedora_45
   subrepo: release
   srcname: kubernetes1.33
@@ -3334,95 +3488,6 @@
     - Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND BSD-3-Clause-HP AND CC-BY-4.0 AND ISC AND MIT AND MPL-2.0
   categories:
     - Unspecified
-- repo: fedora_45
-  subrepo: updates
-  srcname: kubernetes1.34
-  binnames:
-    - kubernetes1.34
-    - kubernetes1.34-kubeadm
-    - kubernetes1.34-client
-    - kubernetes1.34-systemd
-  visiblename: kubernetes1.34
-  version: 1.34.13
-  origversion: 1.34.13-1.fc45
-  status: legacy
-  summary: Open Source Production-Grade Container Scheduling And Management Platform
-  licenses:
-    - Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND BSD-3-Clause-HP AND CC-BY-4.0 AND ISC AND MIT
-  categories:
-    - Unspecified
-- repo: fedora_45
-  subrepo: updates
-  srcname: kubernetes1.35
-  binnames:
-    - kubernetes1.35
-    - kubernetes1.35-kubeadm
-    - kubernetes1.35-client
-    - kubernetes1.35-systemd
-  visiblename: kubernetes1.35
-  version: 1.35.10
-  origversion: 1.35.10-1.fc45
-  status: legacy
-  summary: Open Source Production-Grade Container Scheduling And Management Platform
-  licenses:
-    - Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND BSD-3-Clause-HP AND CC-BY-4.0 AND ISC AND MIT AND MPL-2.0
-  categories:
-    - Unspecified
-- repo: fedora_45
-  subrepo: updates
-  srcname: kubernetes1.36
-  binnames:
-    - kubernetes1.36
-    - kubernetes1.36-kubeadm
-    - kubernetes1.36-client
-    - kubernetes1.36-systemd
-    - kubernetes1.36-debuginfo
-    - kubernetes1.36-debugsource
-  visiblename: kubernetes1.36
-  version: 1.36.6
-  origversion: 1.36.6-1.fc45
-  status: legacy
-  summary: Open Source Production-Grade Container Scheduling And Management Platform
-  licenses:
-    - Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND BSD-3-Clause-HP AND CC-BY-4.0 AND ISC AND MIT AND MPL-2.0
-  categories:
-    - Unspecified
-- repo: fedora_45
-  subrepo: updates
-  srcname: kubernetes1.37
-  binnames:
-    - kubernetes1.37
-    - kubernetes1.37-kubeadm
-    - kubernetes1.37-client
-    - kubernetes1.37-systemd
-    - kubernetes1.37-debuginfo
-    - kubernetes1.37-debugsource
-  visiblename: kubernetes1.37
-  version: 1.37.2
-  origversion: 1.37.2-1.fc45
-  status: outdated
-  summary: Open Source Production-Grade Container Scheduling And Management Platform
-  licenses:
-    - Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND BSD-3-Clause-HP AND CC-BY-4.0 AND ISC AND MIT AND MPL-2.0
-  categories:
-    - Unspecified
-- repo: fedora_rawhide
-  subrepo: development
-  srcname: kubernetes1.34
-  binnames:
-    - kubernetes1.34
-    - kubernetes1.34-kubeadm
-    - kubernetes1.34-client
-    - kubernetes1.34-systemd
-  visiblename: kubernetes1.34
-  version: 1.34.13
-  origversion: 1.34.13-1.fc46
-  status: legacy
-  summary: Open Source Production-Grade Container Scheduling And Management Platform
-  licenses:
-    - Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND BSD-3-Clause-HP AND CC-BY-4.0 AND ISC AND MIT
-  categories:
-    - Unspecified
 - repo: fedora_rawhide
   subrepo: development
   srcname: kubernetes1.35
@@ -3470,9 +3535,9 @@
     - kubernetes1.37-debuginfo
     - kubernetes1.37-debugsource
   visiblename: kubernetes1.37
-  version: 1.37.2
-  origversion: 1.37.2-1.fc46
-  status: outdated
+  version: 1.37.3
+  origversion: 1.37.3-1.fc46
+  status: newest
   summary: Open Source Production-Grade Container Scheduling And Management Platform
   licenses:
     - Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND BSD-3-Clause-HP AND CC-BY-4.0 AND ISC AND MIT AND MPL-2.0
@@ -3482,9 +3547,9 @@
   srcname: net/kube-apiserver
   binname: kube-apiserver
   visiblename: net/kube-apiserver
-  version: 1.37.2
-  origversion: 1.37.2_2
-  status: outdated
+  version: 1.37.3
+  origversion: null
+  status: newest
   summary: Kubernetes API service
   maintainers:
     - ahze@freebsd.org
@@ -3494,9 +3559,9 @@
   srcname: net/kube-controller-manager
   binname: kube-controller-manager
   visiblename: net/kube-controller-manager
-  version: 1.37.2
-  origversion: 1.37.2_2
-  status: outdated
+  version: 1.37.3
+  origversion: null
+  status: newest
   summary: Kubernetes controller manager daemon
   maintainers:
     - ahze@freebsd.org
@@ -3506,26 +3571,25 @@
   srcname: net/kube-scheduler
   binname: kube-scheduler
   visiblename: net/kube-scheduler
-  version: 1.37.2
-  origversion: 1.37.2_2
-  status: outdated
+  version: 1.37.3
+  origversion: null
+  status: newest
   summary: Kubernetes scheduler daemon
   maintainers:
     - ahze@freebsd.org
   categories:
     - net
-- repo: freebsd
-  srcname: sysutils/kubectl
-  binname: kubectl
-  visiblename: sysutils/kubectl
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: kubernetes
+  binname: kubelet
+  visiblename: kubelet
   version: 1.37.2
-  origversion: 1.37.2_1
+  origversion: 1.37.2-1
   status: outdated
-  summary: Kubernetes command-line tool
-  maintainers:
-    - danilo@freebsd.org
-  categories:
-    - sysutils
+  summary: An agent that runs on each node in a Kubernetes cluster making sure that containers are running in a Pod
+  licenses:
+    - Apache-2.0
 - repo: gentoo
   srcname: sys-cluster/kube-proxy
   visiblename: sys-cluster/kube-proxy
@@ -3550,6 +3614,23 @@
   origversion: null
   status: outdated
   summary: Kubernetes Scheduler
+  maintainers:
+    - williamh@gentoo.org
+  licenses:
+    - Apache-2.0
+    - BSD
+    - BSD-2
+    - ISC
+    - MIT
+  categories:
+    - sys-cluster
+- repo: gentoo
+  srcname: sys-cluster/kube-controller-manager
+  visiblename: sys-cluster/kube-controller-manager
+  version: 1.37.0
+  origversion: null
+  status: outdated
+  summary: Kubernetes Controller Manager
   maintainers:
     - williamh@gentoo.org
   licenses:
@@ -3662,6 +3743,17 @@
     - MIT
   categories:
     - sys-cluster
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: kubernetes
+  binname: kube-proxy
+  visiblename: kube-proxy
+  version: 1.37.2
+  origversion: 1.37.2-1
+  status: outdated
+  summary: Kubernetes network proxy that runs on each node
+  licenses:
+    - Apache-2.0
 - repo: gentoo
   srcname: sys-cluster/kube-scheduler
   visiblename: sys-cluster/kube-scheduler
@@ -3713,23 +3805,6 @@
     - MIT
   categories:
     - sys-cluster
-- repo: parrot
-  subrepo: parrot-updates/main
-  srcname: kubernetes
-  binnames:
-    - kubectl
-    - golang-k8s-kubectl-dev
-    - kubernetes-client
-  visiblename: kubernetes
-  version: 1.32.3
-  origversion: 1.32.3+ds-2
-  status: outdated
-  maintainers:
-    - team+kubernetes@tracker.debian.org
-    - arthurbdiniz@gmail.com
-    - ocsi@debian.org
-  categories:
-    - misc
 - repo: gentoo
   srcname: sys-cluster/kubelet
   visiblename: sys-cluster/kubelet
@@ -3866,20 +3941,6 @@
     - MIT
   categories:
     - sys-cluster
-- repo: nix_stable_25_05
-  srcname: kubectl
-  visiblename: kubectl
-  version: 1.33.3
-  origversion: null
-  status: outdated
-  summary: Kubernetes CLI
-  maintainers:
-    - write@ownrisk.dk
-    - jaka@x-truder.net
-    - mail@saschagrunert.de
-    - sbrofeldt@gmail.com
-  licenses:
-    - Apache-2.0
 - repo: gentoo
   srcname: sys-cluster/kubectl
   visiblename: sys-cluster/kubectl
@@ -4075,6 +4136,17 @@
     - MIT
   categories:
     - sys-cluster
+- repo: parabola
+  subrepo: extra
+  srcname: kubernetes
+  binname: kubectl
+  visiblename: kubectl
+  version: 1.37.2
+  origversion: 1.37.2-1
+  status: outdated
+  summary: A command line tool for communicating with a Kubernetes API server
+  licenses:
+    - Apache-2.0
 - repo: liguros_stable
   srcname: sys-cluster/kube-scheduler
   visiblename: sys-cluster/kube-scheduler
@@ -4464,6 +4536,17 @@
     - Apache-2.0
   categories:
     - sys-cluster
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: kubernetes
+  binname: kube-scheduler
+  visiblename: kube-scheduler
+  version: 1.37.2
+  origversion: 1.37.2-1
+  status: outdated
+  summary: Kubernetes control plane component watching over pods on nodes
+  licenses:
+    - Apache-2.0
 - repo: liguros_stable
   srcname: sys-cluster/kube-apiserver
   visiblename: sys-cluster/kube-apiserver
@@ -5175,11 +5258,11 @@
     - sysutils
 - repo: macports
   srcname: sysutils/kubectl
-  binname: kubectl-1.35
-  visiblename: kubectl-1.35
-  version: 1.35.11
+  binname: kubectl-1.37
+  visiblename: kubectl-1.37
+  version: 1.37.3
   origversion: null
-  status: legacy
+  status: newest
   summary: Kubernetes cluster CLI
   maintainers:
     - patarra@github
@@ -5190,11 +5273,11 @@
     - sysutils
 - repo: macports
   srcname: sysutils/kubectl
-  binname: kubectl-1.37
-  visiblename: kubectl-1.37
-  version: 1.37.3
+  binname: kubectl-1.35
+  visiblename: kubectl-1.35
+  version: 1.35.11
   origversion: null
-  status: newest
+  status: legacy
   summary: Kubernetes cluster CLI
   maintainers:
     - patarra@github
@@ -5233,6 +5316,15 @@
     - Apache-2
   categories:
     - sysutils
+- repo: wakemeops
+  subrepo: devops
+  binname: kubectl
+  visiblename: kubectl
+  version: 1.32.1
+  origversion: 1.32.1-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
 - repo: macports
   srcname: sysutils/kubectl
   binname: kubectl-1.32
@@ -5263,21 +5355,17 @@
     - Apache-2
   categories:
     - sysutils
-- repo: macports
-  srcname: sysutils/kubectl
-  binname: kubectl-1.29
-  visiblename: kubectl-1.29
-  version: 1.29.15
-  origversion: null
-  status: legacy
-  summary: Kubernetes cluster CLI
-  maintainers:
-    - patarra@github
-    - herbygillot@github
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: kubernetes
+  binname: kube-apiserver
+  visiblename: kube-apiserver
+  version: 1.37.2
+  origversion: 1.37.2-1
+  status: outdated
+  summary: Kubernetes control plane component exposing the Kubernetes API
   licenses:
-    - Apache-2
-  categories:
-    - sysutils
+    - Apache-2.0
 - repo: macports
   srcname: sysutils/kubectl
   binname: kubectl-1.30
@@ -5308,22 +5396,11 @@
     - Apache-2
   categories:
     - sysutils
-- repo: parabola
-  subrepo: extra
-  srcname: kubernetes
-  binname: kube-proxy
-  visiblename: kube-proxy
-  version: 1.37.2
-  origversion: 1.37.2-1
-  status: outdated
-  summary: Kubernetes network proxy that runs on each node
-  licenses:
-    - Apache-2.0
 - repo: macports
   srcname: sysutils/kubectl
-  binname: kubectl-1.26
-  visiblename: kubectl-1.26
-  version: 1.26.15
+  binname: kubectl-1.29
+  visiblename: kubectl-1.29
+  version: 1.29.15
   origversion: null
   status: legacy
   summary: Kubernetes cluster CLI
@@ -5339,6 +5416,21 @@
   binname: kubectl-1.27
   visiblename: kubectl-1.27
   version: 1.27.16
+  origversion: null
+  status: legacy
+  summary: Kubernetes cluster CLI
+  maintainers:
+    - patarra@github
+    - herbygillot@github
+  licenses:
+    - Apache-2
+  categories:
+    - sysutils
+- repo: macports
+  srcname: sysutils/kubectl
+  binname: kubectl-1.26
+  visiblename: kubectl-1.26
+  version: 1.26.15
   origversion: null
   status: legacy
   summary: Kubernetes cluster CLI
@@ -5403,39 +5495,6 @@
 - repo: manjaro_stable
   subrepo: extra
   srcname: kubernetes
-  binname: kube-scheduler
-  visiblename: kube-scheduler
-  version: 1.37.2
-  origversion: 1.37.2-1
-  status: outdated
-  summary: Kubernetes control plane component watching over pods on nodes
-  licenses:
-    - Apache-2.0
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: kubernetes
-  binname: kubernetes-control-plane-common
-  visiblename: kubernetes-control-plane-common
-  version: 1.37.2
-  origversion: 1.37.2-1
-  status: outdated
-  summary: Common files for Kubernetes control plane packages
-  licenses:
-    - Apache-2.0
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: kubernetes
-  binname: kubectl
-  visiblename: kubectl
-  version: 1.37.2
-  origversion: 1.37.2-1
-  status: outdated
-  summary: A command line tool for communicating with a Kubernetes API server
-  licenses:
-    - Apache-2.0
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: kubernetes
   binname: kube-proxy
   visiblename: kube-proxy
   version: 1.37.2
@@ -5488,51 +5547,7 @@
   summary: An agent that runs on each node in a Kubernetes cluster making sure that containers are running in a Pod
   licenses:
     - Apache-2.0
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: kubernetes
-  binname: kube-apiserver
-  visiblename: kube-apiserver
-  version: 1.37.2
-  origversion: 1.37.2-1
-  status: outdated
-  summary: Kubernetes control plane component exposing the Kubernetes API
-  licenses:
-    - Apache-2.0
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: kubernetes
-  binname: kubectl
-  visiblename: kubectl
-  version: 1.37.2
-  origversion: 1.37.2-1
-  status: outdated
-  summary: A command line tool for communicating with a Kubernetes API server
-  licenses:
-    - Apache-2.0
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: kubernetes
-  binname: kubelet
-  visiblename: kubelet
-  version: 1.37.2
-  origversion: 1.37.2-1
-  status: outdated
-  summary: An agent that runs on each node in a Kubernetes cluster making sure that containers are running in a Pod
-  licenses:
-    - Apache-2.0
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: kubernetes
-  binname: kube-proxy
-  visiblename: kube-proxy
-  version: 1.37.2
-  origversion: 1.37.2-1
-  status: outdated
-  summary: Kubernetes network proxy that runs on each node
-  licenses:
-    - Apache-2.0
-- repo: manjaro_testing
+- repo: manjaro_stable
   subrepo: extra
   srcname: kubernetes
   binname: kube-scheduler
@@ -5541,6 +5556,28 @@
   origversion: 1.37.2-1
   status: outdated
   summary: Kubernetes control plane component watching over pods on nodes
+  licenses:
+    - Apache-2.0
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: kubernetes
+  binname: kubernetes-control-plane-common
+  visiblename: kubernetes-control-plane-common
+  version: 1.37.2
+  origversion: 1.37.2-1
+  status: outdated
+  summary: Common files for Kubernetes control plane packages
+  licenses:
+    - Apache-2.0
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: kubernetes
+  binname: kubectl
+  visiblename: kubectl
+  version: 1.37.2
+  origversion: 1.37.2-1
+  status: outdated
+  summary: A command line tool for communicating with a Kubernetes API server
   licenses:
     - Apache-2.0
 - repo: manjaro_testing
@@ -5576,48 +5613,29 @@
   summary: Common files for Kubernetes control plane packages
   licenses:
     - Apache-2.0
-- repo: manjaro_unstable
+- repo: manjaro_testing
   subrepo: extra
   srcname: kubernetes
-  binname: kubelet
-  visiblename: kubelet
+  binname: kube-apiserver
+  visiblename: kube-apiserver
   version: 1.37.2
   origversion: 1.37.2-1
   status: outdated
-  summary: An agent that runs on each node in a Kubernetes cluster making sure that containers are running in a Pod
+  summary: Kubernetes control plane component exposing the Kubernetes API
   licenses:
     - Apache-2.0
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: kubernetes
-  binname: kube-proxy
-  visiblename: kube-proxy
-  version: 1.37.2
-  origversion: 1.37.2-1
+- repo: nix_stable_24_05
+  srcname: kubectl-convert
+  visiblename: kubectl
+  version: 1.30.1
+  origversion: null
   status: outdated
-  summary: Kubernetes network proxy that runs on each node
-  licenses:
-    - Apache-2.0
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: kubernetes
-  binname: kube-controller-manager
-  visiblename: kube-controller-manager
-  version: 1.37.2
-  origversion: 1.37.2-1
-  status: outdated
-  summary: Kubernetes control plane component that runs controller processes
-  licenses:
-    - Apache-2.0
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: kubernetes
-  binname: kubernetes-control-plane-common
-  visiblename: kubernetes-control-plane-common
-  version: 1.37.2
-  origversion: 1.37.2-1
-  status: outdated
-  summary: Common files for Kubernetes control plane packages
+  summary: Kubernetes CLI
+  maintainers:
+    - write@ownrisk.dk
+    - jaka@x-truder.net
+    - mail@saschagrunert.de
+    - sbrofeldt@gmail.com
   licenses:
     - Apache-2.0
 - repo: nix_stable_24_05
@@ -5669,6 +5687,20 @@
   origversion: null
   status: outdated
   summary: Production-Grade Container Scheduling and Management
+  maintainers:
+    - write@ownrisk.dk
+    - jaka@x-truder.net
+    - mail@saschagrunert.de
+    - sbrofeldt@gmail.com
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_25_05
+  srcname: kubectl
+  visiblename: kubectl
+  version: 1.33.3
+  origversion: null
+  status: outdated
+  summary: Kubernetes CLI
   maintainers:
     - write@ownrisk.dk
     - jaka@x-truder.net
@@ -6486,39 +6518,6 @@
 - repo: parabola
   subrepo: extra
   srcname: kubernetes
-  binname: kube-apiserver
-  visiblename: kube-apiserver
-  version: 1.37.2
-  origversion: 1.37.2-1
-  status: outdated
-  summary: Kubernetes control plane component exposing the Kubernetes API
-  licenses:
-    - Apache-2.0
-- repo: parabola
-  subrepo: extra
-  srcname: kubernetes
-  binname: kubelet
-  visiblename: kubelet
-  version: 1.37.2
-  origversion: 1.37.2-1
-  status: outdated
-  summary: An agent that runs on each node in a Kubernetes cluster making sure that containers are running in a Pod
-  licenses:
-    - Apache-2.0
-- repo: parabola
-  subrepo: extra
-  srcname: kubernetes
-  binname: kube-controller-manager
-  visiblename: kube-controller-manager
-  version: 1.37.2
-  origversion: 1.37.2-1
-  status: outdated
-  summary: Kubernetes control plane component that runs controller processes
-  licenses:
-    - Apache-2.0
-- repo: parabola
-  subrepo: extra
-  srcname: kubernetes
   binname: kubeadm
   visiblename: kubeadm
   version: 1.37.2
@@ -6549,8 +6548,19 @@
   summary: Common files for Kubernetes control plane packages
   licenses:
     - Apache-2.0
+- repo: parabola
+  subrepo: extra
+  srcname: kubernetes
+  binname: kube-controller-manager
+  visiblename: kube-controller-manager
+  version: 1.37.2
+  origversion: 1.37.2-1
+  status: outdated
+  summary: Kubernetes control plane component that runs controller processes
+  licenses:
+    - Apache-2.0
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: kubernetes
   binnames:
     - kubectl
@@ -7010,33 +7020,6 @@
   subrepo: devops
   binname: kubectl
   visiblename: kubectl
-  version: 1.32.1
-  origversion: 1.32.1-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: kubectl
-  visiblename: kubectl
-  version: 1.31.1
-  origversion: 1.31.1-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: kubectl
-  visiblename: kubectl
-  version: 1.31.0
-  origversion: 1.31.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: kubectl
-  visiblename: kubectl
   version: 1.30.3
   origversion: 1.30.3-1~ops2deb
   status: legacy
@@ -7126,27 +7109,116 @@
 - repo: wikidata
   srcname: Q22661306
   visiblename: Kubernetes
-  version: 1.37.2
+  version: 1.37.3
   origversion: null
-  status: outdated
+  status: newest
   summary: software to manage containers on a server-cluster
   licenses:
     - Apache License 2.0
-- repo: macports
-  srcname: sysutils/kubectl
-  binname: kubectl-1.23
-  visiblename: kubectl-1.23
-  version: 1.23.17
-  origversion: null
+- repo: wakemeops
+  subrepo: devops
+  binname: kubectl
+  visiblename: kubectl
+  version: 1.26.1
+  origversion: 1.26.1-1~ops2deb
   status: legacy
-  summary: Kubernetes cluster CLI
   maintainers:
-    - patarra@github
-    - herbygillot@github
+    - ops2deb@upciti.com
+  vulnerable: true
+- repo: aur
+  srcname: kubernetes1.26
+  binname: kubeadm1.26
+  visiblename: kubeadm1.26
+  version: 1.26.10
+  origversion: 1.26.10-1
+  status: outdated
+  summary: A tool for quickly installing Kubernetes and setting up a secure cluster
+  maintainers:
+    - fallback-mnt-aur@repology
   licenses:
-    - Apache-2
+    - Apache-2.0
+  vulnerable: true
+- repo: altsisyphus
+  srcname: kubernetes1.24
+  binnames:
+    - kubernetes1.24-client
+    - kubernetes1.24-common
+    - kubernetes1.24-crio
+    - kubernetes1.24-kubeadm
+    - kubernetes1.24-kubelet
+    - kubernetes1.24-master
+    - kubernetes1.24-node
+  visiblename: kubernetes1.24
+  version: 1.24.17
+  origversion: 1.24.17-alt3
+  status: legacy
+  summary: Container cluster management
+  maintainers:
+    - geochip@altlinux.org
+  licenses:
+    - Apache-2.0
   categories:
-    - sysutils
+    - System/Configuration/Other
+  vulnerable: true
+- repo: aixtoolbox
+  srcname: kubernetes
+  visiblename: kubernetes
+  version: 1.12.4
+  origversion: 1.12.4-1
+  status: outdated
+  summary: Production-Grade Container Scheduling and Management
+  licenses:
+    - ASL 2.0
+  categories:
+    - Applications/System
+  vulnerable: true
+- repo: aur
+  srcname: kubernetes1.26
+  binname: kube-scheduler1.26
+  visiblename: kube-scheduler1.26
+  version: 1.26.10
+  origversion: 1.26.10-1
+  status: outdated
+  summary: Kubernetes control plane component watching over pods on nodes
+  maintainers:
+    - fallback-mnt-aur@repology
+  licenses:
+    - Apache-2.0
+  vulnerable: true
+- repo: aur
+  srcname: kubernetes1.26
+  binname: kube-proxy1.26
+  visiblename: kube-proxy1.26
+  version: 1.26.10
+  origversion: 1.26.10-1
+  status: outdated
+  summary: Kubernetes network proxy that runs on each node
+  maintainers:
+    - fallback-mnt-aur@repology
+  licenses:
+    - Apache-2.0
+  vulnerable: true
+- repo: alt_p11
+  srcname: kubernetes1.23
+  binnames:
+    - kubernetes1.23-client
+    - kubernetes1.23-common
+    - kubernetes1.23-crio
+    - kubernetes1.23-kubeadm
+    - kubernetes1.23-kubelet
+    - kubernetes1.23-master
+    - kubernetes1.23-node
+  visiblename: kubernetes1.23
+  version: 1.23.17
+  origversion: 1.23.17-alt4
+  status: legacy
+  summary: Container cluster management
+  maintainers:
+    - geochip@altlinux.org
+  licenses:
+    - Apache-2.0
+  categories:
+    - System/Configuration/Other
   vulnerable: true
 - repo: alt_p11
   srcname: kubernetes1.24
@@ -7172,10 +7244,10 @@
   vulnerable: true
 - repo: opensuse_leap_15_5
   subrepo: updates/sle
-  srcname: kubernetes1.18
-  visiblename: kubernetes1.18
-  version: 1.18.10
-  origversion: 1.18.10-150200.5.10.1
+  srcname: kubernetes1.23
+  visiblename: kubernetes1.23
+  version: 1.23.17
+  origversion: 1.23.17-150500.3.12.1
   status: legacy
   summary: Container Scheduling and Management
   licenses:
@@ -7183,40 +7255,6 @@
   categories:
     - System/Management
   vulnerable: true
-- repo: aixtoolbox
-  srcname: kubernetes
-  visiblename: kubernetes
-  version: 1.12.4
-  origversion: 1.12.4-1
-  status: outdated
-  summary: Production-Grade Container Scheduling and Management
-  licenses:
-    - ASL 2.0
-  categories:
-    - Applications/System
-  vulnerable: true
-- repo: alt_p11
-  srcname: kubernetes1.23
-  binnames:
-    - kubernetes1.23-client
-    - kubernetes1.23-common
-    - kubernetes1.23-crio
-    - kubernetes1.23-kubeadm
-    - kubernetes1.23-kubelet
-    - kubernetes1.23-master
-    - kubernetes1.23-node
-  visiblename: kubernetes1.23
-  version: 1.23.17
-  origversion: 1.23.17-alt4
-  status: legacy
-  summary: Container cluster management
-  maintainers:
-    - geochip@altlinux.org
-  licenses:
-    - Apache-2.0
-  categories:
-    - System/Configuration/Other
-  vulnerable: true
 - repo: altsisyphus
   srcname: kubernetes1.23
   binnames:
@@ -7230,28 +7268,6 @@
   visiblename: kubernetes1.23
   version: 1.23.17
   origversion: 1.23.17-alt4
-  status: legacy
-  summary: Container cluster management
-  maintainers:
-    - geochip@altlinux.org
-  licenses:
-    - Apache-2.0
-  categories:
-    - System/Configuration/Other
-  vulnerable: true
-- repo: altsisyphus
-  srcname: kubernetes1.24
-  binnames:
-    - kubernetes1.24-client
-    - kubernetes1.24-common
-    - kubernetes1.24-crio
-    - kubernetes1.24-kubeadm
-    - kubernetes1.24-kubelet
-    - kubernetes1.24-master
-    - kubernetes1.24-node
-  visiblename: kubernetes1.24
-  version: 1.24.17
-  origversion: 1.24.17-alt3
   status: legacy
   summary: Container cluster management
   maintainers:
@@ -7282,45 +7298,6 @@
   origversion: 1.26.10-1
   status: outdated
   summary: Kubernetes control plane component that runs controller processes
-  maintainers:
-    - fallback-mnt-aur@repology
-  licenses:
-    - Apache-2.0
-  vulnerable: true
-- repo: aur
-  srcname: kubernetes1.26
-  binname: kube-proxy1.26
-  visiblename: kube-proxy1.26
-  version: 1.26.10
-  origversion: 1.26.10-1
-  status: outdated
-  summary: Kubernetes network proxy that runs on each node
-  maintainers:
-    - fallback-mnt-aur@repology
-  licenses:
-    - Apache-2.0
-  vulnerable: true
-- repo: aur
-  srcname: kubernetes1.26
-  binname: kube-scheduler1.26
-  visiblename: kube-scheduler1.26
-  version: 1.26.10
-  origversion: 1.26.10-1
-  status: outdated
-  summary: Kubernetes control plane component watching over pods on nodes
-  maintainers:
-    - fallback-mnt-aur@repology
-  licenses:
-    - Apache-2.0
-  vulnerable: true
-- repo: aur
-  srcname: kubernetes1.26
-  binname: kubeadm1.26
-  visiblename: kubeadm1.26
-  version: 1.26.10
-  origversion: 1.26.10-1
-  status: outdated
-  summary: A tool for quickly installing Kubernetes and setting up a secure cluster
   maintainers:
     - fallback-mnt-aur@repology
   licenses:
@@ -7438,6 +7415,22 @@
   vulnerable: true
 - repo: macports
   srcname: sysutils/kubectl
+  binname: kubectl-1.22
+  visiblename: kubectl-1.22
+  version: 1.22.17
+  origversion: null
+  status: legacy
+  summary: Kubernetes cluster CLI
+  maintainers:
+    - patarra@github
+    - herbygillot@github
+  licenses:
+    - Apache-2
+  categories:
+    - sysutils
+  vulnerable: true
+- repo: macports
+  srcname: sysutils/kubectl
   binname: kubectl-1.24
   visiblename: kubectl-1.24
   version: 1.24.17
@@ -7452,24 +7445,11 @@
   categories:
     - sysutils
   vulnerable: true
-- repo: opensuse_leap_15_5
-  subrepo: updates/sle
-  srcname: kubernetes1.18
-  visiblename: kubernetes1.18
-  version: 1.18.10
-  origversion: 1.18.10-150200.5.12.1
-  status: legacy
-  summary: Container Scheduling and Management
-  licenses:
-    - Apache-2.0
-  categories:
-    - System/Management
-  vulnerable: true
 - repo: macports
   srcname: sysutils/kubectl
-  binname: kubectl-1.22
-  visiblename: kubectl-1.22
-  version: 1.22.17
+  binname: kubectl-1.23
+  visiblename: kubectl-1.23
+  version: 1.23.17
   origversion: null
   status: legacy
   summary: Kubernetes cluster CLI
@@ -7499,22 +7479,6 @@
   vulnerable: true
 - repo: macports
   srcname: sysutils/kubectl
-  binname: kubectl-1.20
-  visiblename: kubectl-1.20
-  version: 1.20.15
-  origversion: null
-  status: legacy
-  summary: Kubernetes cluster CLI
-  maintainers:
-    - patarra@github
-    - herbygillot@github
-  licenses:
-    - Apache-2
-  categories:
-    - sysutils
-  vulnerable: true
-- repo: macports
-  srcname: sysutils/kubectl
   binname: kubectl-1.19
   visiblename: kubectl-1.19
   version: 1.19.16
@@ -7531,25 +7495,9 @@
   vulnerable: true
 - repo: macports
   srcname: sysutils/kubectl
-  binname: kubectl-1.17
-  visiblename: kubectl-1.17
-  version: 1.17.17
-  origversion: null
-  status: legacy
-  summary: Kubernetes cluster CLI
-  maintainers:
-    - patarra@github
-    - herbygillot@github
-  licenses:
-    - Apache-2
-  categories:
-    - sysutils
-  vulnerable: true
-- repo: macports
-  srcname: sysutils/kubectl
-  binname: kubectl-1.18
-  visiblename: kubectl-1.18
-  version: 1.18.20
+  binname: kubectl-1.20
+  visiblename: kubectl-1.20
+  version: 1.20.15
   origversion: null
   status: legacy
   summary: Kubernetes cluster CLI
@@ -7579,6 +7527,51 @@
   vulnerable: true
 - repo: macports
   srcname: sysutils/kubectl
+  binname: kubectl-1.18
+  visiblename: kubectl-1.18
+  version: 1.18.20
+  origversion: null
+  status: legacy
+  summary: Kubernetes cluster CLI
+  maintainers:
+    - patarra@github
+    - herbygillot@github
+  licenses:
+    - Apache-2
+  categories:
+    - sysutils
+  vulnerable: true
+- repo: macports
+  srcname: sysutils/kubectl
+  binname: kubectl-1.17
+  visiblename: kubectl-1.17
+  version: 1.17.17
+  origversion: null
+  status: legacy
+  summary: Kubernetes cluster CLI
+  maintainers:
+    - patarra@github
+    - herbygillot@github
+  licenses:
+    - Apache-2
+  categories:
+    - sysutils
+  vulnerable: true
+- repo: opensuse_leap_15_5
+  subrepo: updates/sle
+  srcname: kubernetes1.24
+  visiblename: kubernetes1.24
+  version: 1.24.17
+  origversion: 1.24.17-150500.3.22.1
+  status: legacy
+  summary: Container Scheduling and Management
+  licenses:
+    - Apache-2.0
+  categories:
+    - System/Management
+  vulnerable: true
+- repo: macports
+  srcname: sysutils/kubectl
   binname: kubectl-1.15
   visiblename: kubectl-1.15
   version: 1.15.12
@@ -7592,6 +7585,19 @@
     - Apache-2
   categories:
     - sysutils
+  vulnerable: true
+- repo: opensuse_leap_15_5
+  subrepo: updates/sle
+  srcname: kubernetes1.18
+  visiblename: kubernetes1.18
+  version: 1.18.10
+  origversion: 1.18.10-150200.5.17.1
+  status: legacy
+  summary: Container Scheduling and Management
+  licenses:
+    - Apache-2.0
+  categories:
+    - System/Management
   vulnerable: true
 - repo: macports
   srcname: sysutils/kubectl
@@ -7643,22 +7649,6 @@
   vulnerable: true
 - repo: macports
   srcname: sysutils/kubectl
-  binname: kubectl-1.10
-  visiblename: kubectl-1.10
-  version: 1.10.13
-  origversion: null
-  status: legacy
-  summary: Kubernetes cluster CLI
-  maintainers:
-    - patarra@github
-    - herbygillot@github
-  licenses:
-    - Apache-2
-  categories:
-    - sysutils
-  vulnerable: true
-- repo: macports
-  srcname: sysutils/kubectl
   binname: kubectl-1.11
   visiblename: kubectl-1.11
   version: 1.11.10
@@ -7673,25 +7663,28 @@
   categories:
     - sysutils
   vulnerable: true
-- repo: opensuse_leap_15_5
-  subrepo: main/oss
-  srcname: kubernetes
-  visiblename: kubernetes
-  version: 1.18.4
-  origversion: 1.18.4-lp155.2.4
+- repo: macports
+  srcname: sysutils/kubectl
+  binname: kubectl-1.10
+  visiblename: kubectl-1.10
+  version: 1.10.13
+  origversion: null
   status: legacy
-  summary: Container Scheduling and Management
+  summary: Kubernetes cluster CLI
+  maintainers:
+    - patarra@github
+    - herbygillot@github
   licenses:
-    - Apache-2.0
+    - Apache-2
   categories:
-    - System/Management
+    - sysutils
   vulnerable: true
 - repo: opensuse_leap_15_5
-  subrepo: main/oss
+  subrepo: updates/sle
   srcname: kubernetes1.18
   visiblename: kubernetes1.18
-  version: 1.18.4
-  origversion: 1.18.4-lp155.3.15
+  version: 1.18.10
+  origversion: 1.18.10-150200.5.10.1
   status: legacy
   summary: Container Scheduling and Management
   licenses:
@@ -7700,63 +7693,11 @@
     - System/Management
   vulnerable: true
 - repo: opensuse_leap_15_5
-  subrepo: main/oss
-  srcname: kubernetes1.17
-  visiblename: kubernetes1.17
-  version: 1.17.7
-  origversion: 1.17.7-lp155.2.17
-  status: legacy
-  summary: Container Scheduling and Management
-  licenses:
-    - Apache-2.0
-  categories:
-    - System/Management
-  vulnerable: true
-- repo: opensuse_leap_15_5
-  subrepo: main/oss
-  srcname: kubernetes1.19
-  visiblename: kubernetes1.19
-  version: 1.19.15
-  origversion: 1.19.15-lp155.2.17
-  status: legacy
-  summary: Container Scheduling and Management
-  licenses:
-    - Apache-2.0
-  categories:
-    - System/Management
-  vulnerable: true
-- repo: opensuse_leap_15_5
-  subrepo: main/oss
-  srcname: kubernetes1.20
-  visiblename: kubernetes1.20
-  version: 1.20.13
-  origversion: 1.20.13-lp155.2.17
-  status: legacy
-  summary: Container Scheduling and Management
-  licenses:
-    - Apache-2.0
-  categories:
-    - System/Management
-  vulnerable: true
-- repo: opensuse_leap_15_5
-  subrepo: main/oss
-  srcname: kubernetes1.23
-  visiblename: kubernetes1.23
-  version: 1.23.17
-  origversion: 1.23.17-150500.1.3
-  status: legacy
-  summary: Container Scheduling and Management
-  licenses:
-    - Apache-2.0
-  categories:
-    - System/Management
-  vulnerable: true
-- repo: opensuse_leap_15_5
-  subrepo: main/oss
-  srcname: kubernetes1.24
-  visiblename: kubernetes1.24
-  version: 1.24.13
-  origversion: 1.24.13-150500.1.3
+  subrepo: updates/sle
+  srcname: kubernetes1.18
+  visiblename: kubernetes1.18
+  version: 1.18.10
+  origversion: 1.18.10-150200.5.12.1
   status: legacy
   summary: Container Scheduling and Management
   licenses:
@@ -7770,32 +7711,6 @@
   visiblename: kubernetes1.18
   version: 1.18.10
   origversion: 1.18.10-150200.5.15.1
-  status: legacy
-  summary: Container Scheduling and Management
-  licenses:
-    - Apache-2.0
-  categories:
-    - System/Management
-  vulnerable: true
-- repo: opensuse_leap_15_5
-  subrepo: updates/sle
-  srcname: kubernetes1.18
-  visiblename: kubernetes1.18
-  version: 1.18.10
-  origversion: 1.18.10-150200.5.17.1
-  status: legacy
-  summary: Container Scheduling and Management
-  licenses:
-    - Apache-2.0
-  categories:
-    - System/Management
-  vulnerable: true
-- repo: opensuse_leap_15_5
-  subrepo: updates/sle
-  srcname: kubernetes1.23
-  visiblename: kubernetes1.23
-  version: 1.23.17
-  origversion: 1.23.17-150500.3.12.1
   status: legacy
   summary: Container Scheduling and Management
   licenses:
@@ -7951,19 +7866,6 @@
   srcname: kubernetes1.24
   visiblename: kubernetes1.24
   version: 1.24.17
-  origversion: 1.24.17-150500.3.22.1
-  status: legacy
-  summary: Container Scheduling and Management
-  licenses:
-    - Apache-2.0
-  categories:
-    - System/Management
-  vulnerable: true
-- repo: opensuse_leap_15_5
-  subrepo: updates/sle
-  srcname: kubernetes1.24
-  visiblename: kubernetes1.24
-  version: 1.24.17
   origversion: 1.24.17-150500.3.24.1
   status: legacy
   summary: Container Scheduling and Management
@@ -8030,6 +7932,97 @@
   visiblename: kubernetes1.28
   version: 1.28.2
   origversion: 1.28.2-150400.9.3.3
+  status: legacy
+  summary: Container Scheduling and Management
+  licenses:
+    - Apache-2.0
+  categories:
+    - System/Management
+  vulnerable: true
+- repo: opensuse_leap_15_5
+  subrepo: main/oss
+  srcname: kubernetes
+  visiblename: kubernetes
+  version: 1.18.4
+  origversion: 1.18.4-lp155.2.4
+  status: legacy
+  summary: Container Scheduling and Management
+  licenses:
+    - Apache-2.0
+  categories:
+    - System/Management
+  vulnerable: true
+- repo: opensuse_leap_15_5
+  subrepo: main/oss
+  srcname: kubernetes1.18
+  visiblename: kubernetes1.18
+  version: 1.18.4
+  origversion: 1.18.4-lp155.3.15
+  status: legacy
+  summary: Container Scheduling and Management
+  licenses:
+    - Apache-2.0
+  categories:
+    - System/Management
+  vulnerable: true
+- repo: opensuse_leap_15_5
+  subrepo: main/oss
+  srcname: kubernetes1.17
+  visiblename: kubernetes1.17
+  version: 1.17.7
+  origversion: 1.17.7-lp155.2.17
+  status: legacy
+  summary: Container Scheduling and Management
+  licenses:
+    - Apache-2.0
+  categories:
+    - System/Management
+  vulnerable: true
+- repo: opensuse_leap_15_5
+  subrepo: main/oss
+  srcname: kubernetes1.19
+  visiblename: kubernetes1.19
+  version: 1.19.15
+  origversion: 1.19.15-lp155.2.17
+  status: legacy
+  summary: Container Scheduling and Management
+  licenses:
+    - Apache-2.0
+  categories:
+    - System/Management
+  vulnerable: true
+- repo: opensuse_leap_15_5
+  subrepo: main/oss
+  srcname: kubernetes1.20
+  visiblename: kubernetes1.20
+  version: 1.20.13
+  origversion: 1.20.13-lp155.2.17
+  status: legacy
+  summary: Container Scheduling and Management
+  licenses:
+    - Apache-2.0
+  categories:
+    - System/Management
+  vulnerable: true
+- repo: opensuse_leap_15_5
+  subrepo: main/oss
+  srcname: kubernetes1.23
+  visiblename: kubernetes1.23
+  version: 1.23.17
+  origversion: 1.23.17-150500.1.3
+  status: legacy
+  summary: Container Scheduling and Management
+  licenses:
+    - Apache-2.0
+  categories:
+    - System/Management
+  vulnerable: true
+- repo: opensuse_leap_15_5
+  subrepo: main/oss
+  srcname: kubernetes1.24
+  visiblename: kubernetes1.24
+  version: 1.24.13
+  origversion: 1.24.13-150500.1.3
   status: legacy
   summary: Container Scheduling and Management
   licenses:
@@ -8232,19 +8225,6 @@
   categories:
     - System/Management
   vulnerable: true
-- repo: pkgsrc_2026_2
-  srcname: net/kubectl
-  binname: kubectl
-  visiblename: net/kubectl
-  version: 1.22.17
-  origversion: 1.22.17nb35
-  status: outdated
-  summary: Command line tool lets you control Kubernetes clusters
-  maintainers:
-    - leot@netbsd.org
-  categories:
-    - net
-  vulnerable: true
 - repo: pardus_21
   subrepo: main
   srcname: kubernetes
@@ -8258,6 +8238,19 @@
     - ocsi@debian.org
   categories:
     - misc
+  vulnerable: true
+- repo: pkgsrc_2026_2
+  srcname: net/kubectl
+  binname: kubectl
+  visiblename: net/kubectl
+  version: 1.22.17
+  origversion: 1.22.17nb35
+  status: outdated
+  summary: Command line tool lets you control Kubernetes clusters
+  maintainers:
+    - leot@netbsd.org
+  categories:
+    - net
   vulnerable: true
 - repo: pkgsrc_2026_3
   srcname: net/kubectl
@@ -8461,16 +8454,6 @@
   visiblename: kubectl
   version: 1.26.2
   origversion: 1.26.2-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-  vulnerable: true
-- repo: wakemeops
-  subrepo: devops
-  binname: kubectl
-  visiblename: kubectl
-  version: 1.26.1
-  origversion: 1.26.1-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
