@@ -47,40 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 129,342 · **Forks**: 45,015 · **Open issues**: 50,097 · **Contributors**: 4,487
+- **Stars**: 129,383 · **Forks**: 45,023 · **Open issues**: 50,099 · **Contributors**: 4,488
 
 ## Totals (cumulative)
 
-- **Releases**: 830 · **Merged PRs**: 67228 · **Open PRs**: 1376 · **Closed issues**: 48222 · **Open issues**: 1875 · **Commits**: 144109
+- **Releases**: 830 · **Merged PRs**: 67228 · **Open PRs**: 1383 · **Closed issues**: 48221 · **Open issues**: 1878 · **Commits**: 144109
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 4 | 299 | 339 | 40 | 117 | 559 |
-| last60d | 2026-09-30 | 10 | 821 | 587 | 114 | 216 | 1726 |
-| 90d | 2026-08-31 | 15 | 1176 | 774 | 192 | 306 | 2533 |
-| last180d | 2026-06-02 | 32 | 2130 | 1123 | 492 | 532 | 4723 |
-| 360d | 2025-12-04 | 61 | 3822 | 1319 | 1158 | 755 | 8766 |
-| last720d | 2024-12-09 | 100 | 6814 | 1359 | 2766 | 994 | 16874 |
-
-## Distribution status
-
-Reported by **617** distros on [repology.org](https://repology.org/project/kubernetes). **13** are ✅ on the latest upstream release, **280** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `1.36.4` | ⚠️ outdated |
-| Debian 14 | `1.36.4` | ⚠️ outdated |
-| Debian 13 | `1.32.3` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `1.0` | ⚠️ outdated |
-| Arch | `1.37.2` | ⚠️ outdated |
-| Homebrew | `1.37.3` | ✅ latest |
-| Fedora rawhide | `1.35.11` | 🪦 legacy |
-| Nix unstable | `1.37.2` | ⚠️ outdated |
-| Void | `1.37.0` | ⚠️ outdated |
-| Alpine edge | `1.37.2` | ⚠️ outdated |
-| openSUSE Tumbleweed | `1.37.2` | ⚠️ outdated |
+| 30d | 2026-10-31 | 4 | 296 | 341 | 40 | 117 | 559 |
+| last60d | 2026-10-01 | 10 | 809 | 584 | 110 | 215 | 1726 |
+| 90d | 2026-09-01 | 15 | 1162 | 769 | 190 | 308 | 2533 |
+| last180d | 2026-06-03 | 32 | 2118 | 1127 | 487 | 531 | 4723 |
+| 360d | 2025-12-05 | 61 | 3805 | 1326 | 1152 | 757 | 8766 |
+| last720d | 2024-12-10 | 100 | 6804 | 1366 | 2758 | 996 | 16872 |
 
 ## Improve this data
 
@@ -91,4 +73,4 @@ Install metadata for kubernetes lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T09:09:02Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T11:21:08Z._
