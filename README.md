@@ -14,11 +14,11 @@ x install kubernetes
 
 ## Code insight
 
-Total: **5,943,989** lines of code across **26734** files in the top 5 languages.
+Total: **5,944,217** lines of code across **26734** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 4,419,854 | 821,926 | 470,703 | 18376 |
+| Go | 4,420,082 | 821,940 | 470,722 | 18376 |
 | Json | 1,051,415 | 0 | 0 | 1236 |
 | Yaml | 406,304 | 2,744 | 653 | 6687 |
 | Sh | 33,368 | 12,490 | 6,412 | 299 |
@@ -43,44 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.38.0-rc.0` (2026-11-25)
-- **Last commit**: 2026-12-05
+- **Last commit**: 2026-12-07
 
 ## Popularity
 
-- **Stars**: 128,949 · **Forks**: 45,055 · **Open issues**: 50,132 · **Contributors**: 4,487
+- **Stars**: 128,993 · **Forks**: 45,069 · **Open issues**: 50,149 · **Contributors**: 4,487
 
 ## Totals (cumulative)
 
-- **Releases**: 831 · **Merged PRs**: 67251 · **Open PRs**: 1455 · **Closed issues**: 48225 · **Open issues**: 1907 · **Commits**: 144136
+- **Releases**: 831 · **Merged PRs**: 67257 · **Open PRs**: 1494 · **Closed issues**: 48224 · **Open issues**: 1925 · **Commits**: 144150
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 5 | 181 | 376 | 32 | 125 | 293 |
-| last60d | 2026-10-07 | 11 | 728 | 612 | 103 | 230 | 1529 |
-| 90d | 2026-09-07 | 16 | 1130 | 812 | 179 | 324 | 2372 |
-| last180d | 2026-06-09 | 33 | 2089 | 1184 | 476 | 546 | 4499 |
-| 360d | 2025-12-11 | 59 | 3797 | 1400 | 1133 | 781 | 8666 |
-| last720d | 2024-12-16 | 100 | 6783 | 1440 | 2743 | 1022 | 16755 |
-
-## Distribution status
-
-Reported by **628** distros on [repology.org](https://repology.org/project/kubernetes). **70** are ✅ on the latest upstream release, **235** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `1.36.4` | ⚠️ outdated |
-| Debian 14 | `1.36.4` | ⚠️ outdated |
-| Debian 13 | `1.32.3` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `1.0` | ⚠️ outdated |
-| Arch | `1.37.3` | ✅ latest |
-| Homebrew | `1.32.13` | 🪦 legacy |
-| Fedora rawhide | `1.35.11` | 🪦 legacy |
-| Nix unstable | `1.37.2` | ⚠️ outdated |
-| Void | `1.37.0` | ⚠️ outdated |
-| Alpine edge | `1.37.3` | ✅ latest |
-| openSUSE Tumbleweed | `1.37.3` | ✅ latest |
+| 30d | 2026-11-08 | 4 | 169 | 398 | 31 | 135 | 306 |
+| last60d | 2026-10-09 | 10 | 690 | 638 | 93 | 242 | 1543 |
+| 90d | 2026-09-09 | 16 | 1101 | 839 | 169 | 336 | 2386 |
+| last180d | 2026-06-11 | 33 | 2065 | 1222 | 470 | 560 | 4513 |
+| 360d | 2025-12-13 | 59 | 3796 | 1439 | 1129 | 799 | 8680 |
+| last720d | 2024-12-18 | 100 | 6776 | 1479 | 2731 | 1039 | 16734 |
 
 ## Improve this data
 
@@ -91,4 +73,4 @@ Install metadata for kubernetes lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T09:09:53Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T12:58:23Z._
