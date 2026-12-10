@@ -42,27 +42,27 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v1.35.12` (2026-12-09)
+- **Latest**: `v1.38.0-rc.1` (2026-12-09)
 - **Last commit**: 2026-12-09
 
 ## Popularity
 
-- **Stars**: 129,017 · **Forks**: 45,085 · **Open issues**: 50,160 · **Contributors**: 4,487
+- **Stars**: 128,939 · **Forks**: 45,084 · **Open issues**: 50,169 · **Contributors**: 4,487
 
 ## Totals (cumulative)
 
-- **Releases**: 834 · **Merged PRs**: 67270 · **Open PRs**: 1515 · **Closed issues**: 48229 · **Open issues**: 1931 · **Commits**: 144173
+- **Releases**: 835 · **Merged PRs**: 67270 · **Open PRs**: 1522 · **Closed issues**: 48234 · **Open issues**: 1935 · **Commits**: 144174
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 7 | 165 | 410 | 35 | 135 | 328 |
-| last60d | 2026-10-10 | 13 | 693 | 652 | 98 | 247 | 1566 |
-| 90d | 2026-09-10 | 19 | 1101 | 855 | 172 | 336 | 2409 |
-| last180d | 2026-06-12 | 35 | 2061 | 1238 | 471 | 561 | 4536 |
-| 360d | 2025-12-14 | 62 | 3805 | 1460 | 1134 | 803 | 8703 |
-| last720d | 2024-12-19 | 100 | 6781 | 1500 | 2728 | 1044 | 16748 |
+| 30d | 2026-11-10 | 8 | 150 | 428 | 34 | 137 | 329 |
+| last60d | 2026-10-11 | 14 | 689 | 673 | 101 | 253 | 1567 |
+| 90d | 2026-09-11 | 20 | 1091 | 870 | 174 | 339 | 2410 |
+| last180d | 2026-06-13 | 32 | 2057 | 1241 | 474 | 566 | 4537 |
+| 360d | 2025-12-15 | 63 | 3801 | 1467 | 1139 | 806 | 8704 |
+| last720d | 2024-12-20 | 100 | 6760 | 1507 | 2725 | 1048 | 16739 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for kubernetes lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T13:35:29Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T15:49:07Z._
