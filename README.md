@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 128,891 · **Forks**: 44,955 · **Open issues**: 50,180 · **Contributors**: 4,487
+- **Stars**: 128,897 · **Forks**: 44,960 · **Open issues**: 50,187 · **Contributors**: 4,487
 
 ## Totals (cumulative)
 
-- **Releases**: 835 · **Merged PRs**: 67270 · **Open PRs**: 1557 · **Closed issues**: 48236 · **Open issues**: 1944 · **Commits**: 144174
+- **Releases**: 835 · **Merged PRs**: 67270 · **Open PRs**: 1564 · **Closed issues**: 48239 · **Open issues**: 1948 · **Commits**: 144174
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 8 | 123 | 419 | 28 | 136 | 113 |
-| last60d | 2026-10-14 | 14 | 635 | 689 | 92 | 252 | 1360 |
-| 90d | 2026-09-14 | 20 | 1070 | 893 | 170 | 339 | 2251 |
-| last180d | 2026-06-16 | 32 | 2012 | 1269 | 471 | 565 | 4348 |
-| 360d | 2025-12-18 | 61 | 3764 | 1502 | 1125 | 810 | 8594 |
-| last720d | 2024-12-23 | 100 | 6753 | 1542 | 2721 | 1056 | 16712 |
+| 30d | 2026-11-14 | 8 | 114 | 413 | 30 | 139 | 113 |
+| last60d | 2026-10-15 | 14 | 620 | 688 | 92 | 250 | 1360 |
+| 90d | 2026-09-15 | 20 | 1060 | 893 | 169 | 343 | 2251 |
+| last180d | 2026-06-17 | 32 | 1996 | 1274 | 469 | 565 | 4348 |
+| 360d | 2025-12-19 | 61 | 3755 | 1509 | 1123 | 814 | 8594 |
+| last720d | 2024-12-24 | 100 | 6748 | 1549 | 2719 | 1060 | 16708 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for kubernetes lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T14:09:16Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T16:29:56Z._
