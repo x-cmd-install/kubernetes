@@ -43,14 +43,14 @@
   "body": "\nSee [kubernetes-announce@](https://groups.google.com/forum/#!forum/kubernetes-announce). Additional binary downloads are linked in the [CHANGELOG](https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.38.md).\n\nSee the [CHANGELOG](https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.38.md) for more details.\n\n\n\n",
   "reactions": {
     "url": "https://api.github.com/repos/kubernetes/kubernetes/releases/485107642/reactions",
-    "total_count": 40,
+    "total_count": 44,
     "+1": 0,
     "-1": 0,
     "laugh": 0,
-    "hooray": 16,
+    "hooray": 17,
     "confused": 0,
-    "heart": 18,
-    "rocket": 4,
+    "heart": 20,
+    "rocket": 5,
     "eyes": 2
   }
 }
