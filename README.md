@@ -14,11 +14,11 @@ x install kubernetes
 
 ## Code insight
 
-Total: **5,955,288** lines of code across **26743** files in the top 5 languages.
+Total: **5,955,275** lines of code across **26743** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 4,430,871 | 824,884 | 471,599 | 18384 |
+| Go | 4,430,858 | 824,884 | 471,599 | 18384 |
 | Json | 1,051,400 | 0 | 0 | 1236 |
 | Yaml | 406,435 | 2,767 | 656 | 6687 |
 | Sh | 33,423 | 12,527 | 6,432 | 300 |
@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 127,807 · **Forks**: 44,601 · **Open issues**: 50,229 · **Contributors**: 4,509
+- **Stars**: 127,835 · **Forks**: 44,608 · **Open issues**: 50,232 · **Contributors**: 4,509
 
 ## Totals (cumulative)
 
-- **Releases**: 836 · **Merged PRs**: 67383 · **Open PRs**: 1476 · **Closed issues**: 48348 · **Open issues**: 1881 · **Commits**: 144436
+- **Releases**: 836 · **Merged PRs**: 67385 · **Open PRs**: 1502 · **Closed issues**: 48377 · **Open issues**: 1855 · **Commits**: 144440
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 9 | 103 | 422 | 32 | 139 | 317 |
-| last60d | 2026-10-20 | 15 | 645 | 689 | 105 | 249 | 1605 |
-| 90d | 2026-09-20 | 21 | 1108 | 888 | 183 | 350 | 2508 |
-| last180d | 2026-06-22 | 33 | 2052 | 1251 | 489 | 575 | 4610 |
-| 360d | 2025-12-24 | 62 | 3848 | 1428 | 1165 | 797 | 8858 |
-| last720d | 2024-12-29 | 100 | 6851 | 1462 | 2786 | 1024 | 16964 |
+| 30d | 2026-11-20 | 9 | 99 | 451 | 31 | 138 | 246 |
+| last60d | 2026-10-21 | 15 | 617 | 723 | 100 | 248 | 1328 |
+| 90d | 2026-09-21 | 21 | 1097 | 921 | 177 | 349 | 2327 |
+| last180d | 2026-06-23 | 33 | 2036 | 1281 | 490 | 575 | 4391 |
+| 360d | 2025-12-25 | 62 | 3847 | 1454 | 1174 | 790 | 8817 |
+| last720d | 2024-12-30 | 100 | 6845 | 1488 | 2803 | 1009 | 16965 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for kubernetes lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T06:10:05Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T06:11:01Z._
