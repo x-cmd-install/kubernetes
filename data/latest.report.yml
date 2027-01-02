@@ -7,7 +7,7 @@ about:
   latestVersion: "v1.38.0"
   latestRelease: "v1.38.0"
   latestPrerelease: "v1.38.0-rc.1"
-  collectedAt: 2027-01-01T08:04:05Z
+  collectedAt: 2027-01-02T07:29:58Z
 timeline:
   created: 2014-06-06
   lastCommit: 2026-12-31
@@ -15,13 +15,13 @@ timeline:
   lastRelease: 2026-12-16
   lastPrerelease: 2026-12-10
 popularity:
-  star: 128099
+  star: 128126
   watcher: 3255
-  fork: 44664
+  fork: 44656
   release: 836
-  contributor: 4519
-  pullRequest: 94450
-  issue: 50333
+  contributor: 4520
+  pullRequest: 94471
+  issue: 50340
 language:
   Go: 109210454
   Shell: 1945087
@@ -36,63 +36,63 @@ language:
 totalBytes: 111433362
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 6
-    mergedPR: 95
-    openPR: 543
+    mergedPR: 89
+    openPR: 555
     closedIssue: 31
-    openIssue: 181
+    openIssue: 186
     commit: 288
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 10
-    mergedPR: 428
-    openPR: 840
-    closedIssue: 84
-    openIssue: 301
+    mergedPR: 398
+    openPR: 851
+    closedIssue: 82
+    openIssue: 306
     commit: 1076
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 16
-    mergedPR: 976
-    openPR: 1047
-    closedIssue: 156
-    openIssue: 399
+    mergedPR: 970
+    openPR: 1065
+    closedIssue: 155
+    openIssue: 406
     commit: 2215
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 32
-    mergedPR: 1940
-    openPR: 1404
-    closedIssue: 488
-    openIssue: 613
+    mergedPR: 1927
+    openPR: 1420
+    closedIssue: 487
+    openIssue: 618
     commit: 4256
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 62
-    mergedPR: 3837
-    openPR: 1514
-    closedIssue: 1198
-    openIssue: 836
+    mergedPR: 3822
+    openPR: 1531
+    closedIssue: 1196
+    openIssue: 840
     commit: 8823
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 100
-    mergedPR: 6821
-    openPR: 1533
-    closedIssue: 2824
-    openIssue: 1048
-    commit: 16949
+    mergedPR: 6819
+    openPR: 1550
+    closedIssue: 2826
+    openIssue: 1051
+    commit: 16941
 total:
   release: 836
   mergedPR: 67424
-  openPR: 1543
-  closedIssue: 48448
-  openIssue: 1885
+  openPR: 1560
+  closedIssue: 48452
+  openIssue: 1888
   commit: 144529
 ---
 path: /home/runner/.x-repo/github.com/kubernetes/kubernetes
-collectedAt: 2027-01-01T08:07:12Z
+collectedAt: 2027-01-02T07:33:24Z
 loc:
   Go:
     code: 4434011
